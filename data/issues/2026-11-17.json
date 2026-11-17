@@ -1,0 +1,260 @@
+{
+  "date": "2026-11-17",
+  "window_start": "2026-11-13",
+  "stories": [
+    {
+      "headline": "New Google AdMob AI tools help app creators build, fix, and grow faster",
+      "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/",
+      "source": "Google Blog (The Keyword)",
+      "published": "2026-11-16",
+      "topic": "mcp",
+      "companies": [
+        "Google",
+        "AdMob"
+      ],
+      "summary": "AdMob announced three AI tools. An AdMob MCP server, still in early testing, will let AI agents read account data, create ad units and manage mediation settings, with wider access planned for early 2027. Six agent skills for AI coding assistants are available now. Ask AdMob, a Gemini assistant that flags setup and SDK errors, recommends SDK bidders and turns plain-language prompts into brand safety rules, starts testing in the coming months. Developers must approve every change before it is applied.",
+      "why_it_matters": "Google is now extending MCP from the buy side (the Google Ads MCP) to app monetization. That puts the main mobile ad platform behind an agent layer that other SSPs and mediation tools will be measured against, and makes agents touching mediation and price floors a near-term issue for app publishers.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Media Buying Briefing: Buyers grapple with incoming Amazon reporting changes",
+      "url": "https://digiday.com/media-buying/media-buying-briefing-buyers-grapple-with-incoming-amazon-reporting-changes/",
+      "source": "Digiday",
+      "published": "2026-11-16",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads",
+        "Google"
+      ],
+      "summary": "From January 1, Amazon will count an impression only when the ad actually appears on screen, not when it starts downloading. Amazon estimates its retail-site display ads will report about 63% fewer impressions. Google is making a similar change effective February 17, and Amazon has not said whether pricing or billing will change.",
+      "why_it_matters": "Media mix models, frequency caps and CPM benchmarks built on Amazon impression counts will need recalibrating, and fewer reported impressions could push up the price of top-of-page placements.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Malware spread through Optimizely hits 178 organizations, including BBC, CNN and Zoom",
+      "url": "https://www.helpnetsecurity.com/2026/11/17/optimizely-vulnerability-malicious-javascript/",
+      "source": "Help Net Security",
+      "published": "2026-11-17",
+      "topic": "product",
+      "companies": [
+        "Optimizely",
+        "Salesforce"
+      ],
+      "summary": "On November 16, an attacker exploited a flaw in Optimizely's Experimentation product to push malicious JavaScript through Optimizely's own CDN to at least 178 customer sites. The code swapped crypto wallet addresses, skimmed card data and stole cookies. Optimizely says it has fixed the flaw and removed the code, and Salesforce disabled scripts as a precaution.",
+      "why_it_matters": "Trusted martech tags running in customers' browsers proved to be an attack route, so expect stricter tag governance and scrutiny of every client-side data and experimentation vendor.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Instagram now lets creators add Amazon affiliate links in reels and feed posts",
+      "url": "https://techcrunch.com/2026/11/16/instagram-now-lets-creators-add-amazon-affiliate-links-in-reels-and-feed-posts/",
+      "source": "TechCrunch",
+      "published": "2026-11-16",
+      "topic": "partnerships",
+      "companies": [
+        "Meta",
+        "Instagram",
+        "Amazon"
+      ],
+      "summary": "US creators in Amazon's Influencer Program can now put Amazon affiliate links directly on Instagram Reels (up to 30 products) and feed posts (up to 20), set up from the Professional Dashboard. Instagram takes no commission and Amazon still pays the affiliate earnings. Instagram says these in-post links get about twice the clicks of links in a creator's bio.",
+      "why_it_matters": "Two rival walled gardens are joining up so purchases can start on Instagram and finish on Amazon, which turns creator content into a measurable route to Amazon sales and puts pressure on retail media networks and affiliate networks like LTK and ShopMy.",
+      "confidence": "high"
+    },
+    {
+      "headline": "As AI Reshapes How Consumers Discover Brands, Bloomreach Acquires AEO Leader AthenaHQ to Turn AI Visibility Into Measurable Revenue",
+      "url": "https://www.bloomreach.com/en/news/2026/as-ai-reshapes-how-consumers-discover-brands-bloomreach-acquires-aeo-leader-athenahq-to-turn-ai-visibility-into-measurable-revenue",
+      "source": "Bloomreach (press release; also on Business Wire)",
+      "published": "2026-11-16",
+      "topic": "mna",
+      "companies": [
+        "Bloomreach",
+        "AthenaHQ"
+      ],
+      "summary": "Bloomreach, which sells AI-driven personalization software, bought AthenaHQ for an undisclosed price. AthenaHQ is a Y Combinator-backed startup that helps brands get mentioned in AI-generated answers (answer engine optimization). Its machine-learning model predicts how likely a piece of content is to be cited, and Bloomreach plans to link that to its Loomi AI so a brand's visibility in AI answers can be tied to sales.",
+      "why_it_matters": "Brands increasingly reach shoppers through AI assistants, and this deal makes visibility in AI answers a measured, revenue-linked line in the marketing stack, after Adobe bought Semrush earlier this year.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Iterable Opens Its Platform to Claude, ChatGPT, and Cursor with a Hosted MCP Server",
+      "url": "https://www.martech360.com/news/stack-platforms/iterable-opens-its-platform-to-claude-chatgpt-and-cursor-with-a-hosted-mcp-server",
+      "source": "MarTech360",
+      "published": "2026-11-13",
+      "topic": "mcp",
+      "companies": [
+        "Iterable",
+        "Anthropic",
+        "OpenAI",
+        "Cursor"
+      ],
+      "summary": "Iterable's Winter Product Launch adds a hosted MCP server. Marketers can build and stage customer journeys, preview emails and check campaign performance from Claude, ChatGPT or Cursor, with requests handled by Iterable's Nova Agent and each user signing in with their own Iterable login. The launch also adds new ad-audience syncs to Reddit Ads, ChatGPT Ads, Snapchat and Microsoft Advertising.",
+      "why_it_matters": "This moves CRM and lifecycle MCP from an open-source, do-it-yourself setup to a hosted service with per-user login, the kind of governance enterprises need before agents can change journeys.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google to honor browser opt-out signals in Louisiana and Vermont from Nov 17",
+      "url": "https://ppc.land/google-to-honor-browser-opt-out-signals-in-louisiana-and-vermont-from-nov-17/",
+      "source": "PPC Land",
+      "published": "2026-11-16",
+      "topic": "audience_data",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Starting November 17, 2026, AdSense will treat Global Privacy Control signals from Louisiana and Vermont users as opt-outs and serve those ad requests under Restricted Data Processing. Louisiana's law takes effect January 1, 2027 and Vermont's January 1, 2028. Google has not said whether Ad Manager or AdMob are included.",
+      "why_it_matters": "Each state that makes browser opt-out signals binding shrinks the share of US inventory that can carry personalized targeting by default, which lowers the value of addressable reach on the open web.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Meta can halve Italy's EUR805m Facebook fine by complying, decision shows",
+      "url": "https://ppc.land/meta-can-halve-italys-eur805m-facebook-fine-by-complying-decision-shows/",
+      "source": "PPC Land",
+      "published": "2026-11-17",
+      "topic": "audience_data",
+      "companies": [
+        "Meta"
+      ],
+      "summary": "Italy's data protection authority (the Garante) fined Meta EUR805M, announced November 14, because the Facebook Android app accessed users' photo galleries for a 'tips' feature without specific prior consent. The fine rests on Italy's version of the EU ePrivacy rule on device access. Meta can pay half if it complies with the orders.",
+      "why_it_matters": "The ruling treats simply reading data on a device as 'access' that needs consent, whatever the purpose. That reasoning would also cover on-device signal collection for ads or measurement in the EU.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Character.ai's $10m sale hinges on moving chats without further consent",
+      "url": "https://ppc.land/character-ais-10m-sale-hinges-on-moving-chats-without-further-consent/",
+      "source": "PPC Land",
+      "published": "2026-11-17",
+      "topic": "mna",
+      "companies": [
+        "Character.ai",
+        "Smirks and Pangs Acquisition LLC"
+      ],
+      "summary": "Bankrupt Character.ai filed a $10M agreement to sell itself on November 16, 2026. The assets include records for roughly 163M users, chat content, ad platform accounts, advertising and analytics data, and records of users' targeted-advertising opt-outs. The deal requires a court order allowing the data to move 'without requiring any further consent'. The auction is set for December 1.",
+      "why_it_matters": "It is a test case for whether consumer AI chat data and ad opt-out records can pass to a new owner in bankruptcy without fresh consent, which matters as AI chat surfaces become ad inventory.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon's $78bn ad machine now sets the defaults agencies buy inside",
+      "url": "https://ppc.land/amazons-78bn-ad-machine-now-sets-the-defaults-agencies-buy-inside/",
+      "source": "PPC Land",
+      "published": "2026-11-14",
+      "topic": "audience_data",
+      "companies": [
+        "Amazon Ads",
+        "Attain"
+      ],
+      "summary": "A long special report on how Amazon's DSP (DVA+) and Amazon Marketing Cloud (AMC) set the terms agencies buy under. It notes that free querying of AMC's paid audience features ends December 31, 2026, with no price yet announced for 2027. It also notes that data and audience fees are charged on top of the advertised 0-1% platform fees, and that Attain now offers off-Amazon purchase audiences inside DVA+.",
+      "why_it_matters": "Amazon's clean-room data and audience costs for 2027 are still unknown, a budgeting risk for any agency whose retail media plans depend on AMC.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Ads adds invalid traffic savings data, campaign-level reports in transparency push",
+      "url": "https://www.storyboard18.com/how-it-works/google-ads-launches-invalid-traffic-overview-card-ws-l-114657.htm",
+      "source": "Storyboard18",
+      "published": "2026-11-13",
+      "topic": "product",
+      "companies": [
+        "Google",
+        "Google Ads",
+        "Search Ads 360"
+      ],
+      "summary": "An Invalid Traffic Overview Card is rolling out globally in Google Ads and Search Ads 360. It shows how much spend Google filtered before billing, the credits it issued after billing, and daily and campaign-level trends with CSV downloads. AdExchanger first reported it on November 12, one day before the window.",
+      "why_it_matters": "Advertisers now see bot filtering and refunds reported by Google about itself, which gives them a baseline to compare against third-party verification vendors in invalid traffic disputes.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon allows one measurement vendor per ad study, with no switching later",
+      "url": "https://ppc.land/amazon-allows-one-measurement-vendor-per-ad-study-with-no-switching-later/",
+      "source": "PPC Land",
+      "published": "2026-11-17",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads",
+        "Nielsen",
+        "Claritas",
+        "InMarket",
+        "Foursquare",
+        "Innovid"
+      ],
+      "summary": "Amazon's self-service third-party measurement studies in its DSP lock each study to one billing route, either billed by Amazon or contracted with the vendor, and the choice can't be changed once the study starts. Setup must be done before the campaign launches. Twelve vendors offer their own dashboards. Pricing, minimum impression thresholds and the country list are unclear or not disclosed.",
+      "why_it_matters": "Third-party checking of Amazon's own outcome claims now depends on setup choices made before launch, which affects how independent the verification of retail media outcomes really is.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon blocks ZIP code targeting for housing ads in US, Canada, EU and UK",
+      "url": "https://ppc.land/amazon-blocks-zip-code-targeting-for-housing-ads-in-us-canada-eu-and-uk/",
+      "source": "PPC Land",
+      "published": "2026-11-16",
+      "topic": "audience_data",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "A new Amazon Ads 'Real estate' policy page, updated November 15, 2026, removes demographic audiences and ZIP/postal-code targeting for ads about specific homes for sale or rent in the US, Canada, EU and UK. It also closes seven placements, including the homepage and Brand Stores, to property ads. Unlike Meta (15-mile radius) and Google (1 km), it sets no minimum targeting radius.",
+      "why_it_matters": "Amazon is adding its own limits on targeting in sensitive categories as it moves into off-Amazon and streaming TV inventory, so buyers in regulated verticals cannot assume its audience data works the same across categories.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Six seconds can now count as a watched video ad on Meta",
+      "url": "https://ppc.land/six-seconds-can-now-count-as-a-watched-video-ad-on-meta/",
+      "source": "PPC Land",
+      "published": "2026-11-16",
+      "topic": "product",
+      "companies": [
+        "Meta"
+      ],
+      "summary": "Meta advertisers using Awareness and Engagement objectives can set the minimum watch time for a ThruPlay to 6 seconds instead of the 15-second default, for both auction and reservation buying. The report relies on a practitioner's LinkedIn post and the Meta ad interface, not an announcement from Meta.",
+      "why_it_matters": "A shorter definition of a completed view makes ThruPlay-based cost-per-view benchmarks harder to compare over time and across Reels-heavy plans.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "AdMesh and Inuxu (Adgebra) Partner to Bring AI-Powered Conversational Advertising to Publishers",
+      "url": "https://agencyreporter.com/admesh-and-inuxu-adgebra-partner-to-bring-ai-powered-conversational-advertising-to-publishers",
+      "source": "Agency Reporter",
+      "published": "2026-11-16",
+      "topic": "partnerships",
+      "companies": [
+        "AdMesh",
+        "Inuxu",
+        "Adgebra"
+      ],
+      "summary": "AdMesh, an agentic ad-infrastructure startup, is giving publishers in Inuxu's Adgebra network AI assistants that readers can chat with, plus clearly labeled sponsored recommendations chosen from what the reader is asking about. AdMesh supplies the AI and ad stack, and Inuxu handles bringing publishers on board.",
+      "why_it_matters": "Publishers are starting to build their own chatbot ad inventory to keep conversational ad money from going only to ChatGPT and other big AI platforms.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Deloitte Digital takes the holdco operating system pitch straight to the CEO",
+      "url": "https://digiday.com/marketing/deloitte-digital-takes-the-holdco-operating-system-pitch-straight-to-the-ceo/",
+      "source": "Digiday",
+      "published": "2026-11-16",
+      "topic": "product",
+      "companies": [
+        "Deloitte Digital"
+      ],
+      "summary": "Deloitte Digital is selling Converge Front Office, its AI agent system for marketing and sales, as a license that needs C-suite approval. The marketing and sales modules are live and a commerce module is planned. In one sales pilot, outbound email response rose from 17% to about 56% before settling in the 30% range after rollout. This is coverage of how the product is being sold, not a new launch announcement.",
+      "why_it_matters": "Consultancies are pitching agent operating systems directly to CEOs, competing with holding company platforms and martech suites for spend on AI orchestration.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon sellers can pay to request reviews up to 150 days after delivery",
+      "url": "https://ppc.land/amazon-sellers-can-pay-to-request-reviews-up-to-150-days-after-delivery/",
+      "source": "PPC Land",
+      "published": "2026-11-17",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Amazon Ads Support Center pages updated on November 16 describe the US open beta of Review Requests. The format automatically targets buyers 7 to 150 days after delivery, has no manual targeting, uses one bid per ad group, and only works for products with fewer than 1,000 ratings. Amazon first announced the format on September 29, so the new part is the live setup and reporting details.",
+      "why_it_matters": "This is a pay-for-outcome ad unit aimed at reviews rather than sales, which shows Amazon making money from retail-media placements further along the purchase funnel.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Hearst Magazines Launches a Creator Studio Built Like a Talent Agency",
+      "url": "https://www.adweek.com/media/hearst-creator-studios-talent-agency-magazines/",
+      "source": "Adweek",
+      "published": "2026-11-16",
+      "topic": "product",
+      "companies": [
+        "Hearst Magazines"
+      ],
+      "summary": "Hearst launched Hearst Creator Studios with 50 creators across brands including Cosmopolitan, Elle and Delish, plus seven creator-led series sold as sponsorships. It plans to triple the roster within six months. The publish date is inferred from the article's 'on Monday' and same-day coverage elsewhere.",
+      "why_it_matters": "Publishers are packaging creators as sponsorship inventory, which competes with creator marketplaces such as TikTok One and PubMatic's Creator Marketplace for branded content budgets.",
+      "confidence": "low"
+    }
+  ]
+}
