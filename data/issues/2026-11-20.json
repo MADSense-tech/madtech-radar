@@ -1,0 +1,461 @@
+{
+  "date": "2026-11-20",
+  "window_start": "2026-11-17",
+  "stories": [
+    {
+      "headline": "Bending Spoons has entered into a definitive agreement to acquire Mailchimp",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002004711/000200471126000026/bsp_ex99-1.htm",
+      "source": "Bending Spoons press release (SEC Form 6-K exhibit)",
+      "published": "2026-11-19",
+      "topic": "mna",
+      "companies": [
+        "Bending Spoons",
+        "Mailchimp",
+        "Intuit"
+      ],
+      "summary": "Bending Spoons signed a definitive agreement to buy the email marketing platform Mailchimp from Intuit at an enterprise value of $3.68 billion. The deal is all cash, but Intuit will put $368 million of the proceeds back into new Bending Spoons shares. It is expected to close in early 2027, subject to regulatory approval.",
+      "why_it_matters": "Intuit is selling Mailchimp for roughly 30% of the ~$12B it paid in 2021, which resets valuations for SMB martech. Bending Spoons tends to restructure the products it buys, so Mailchimp's integration and data partners could see changes to its roadmap and pricing.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Exclusive: AppLovin among firms in talks to acquire Criteo, sources say",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/18/exclusive-applovin-among-firms-in-talks-to-acquire-criteo-sources-say",
+      "source": "Reuters (syndicated by The Star)",
+      "published": "2026-11-17",
+      "topic": "mna",
+      "companies": [
+        "AppLovin",
+        "Criteo",
+        "Vista Equity Partners",
+        "Quinti Capital"
+      ],
+      "summary": "Reuters, citing two people familiar with the matter, reported that AppLovin is among the parties in talks to buy Criteo, which is worth about $1B. Vista Equity and Quinti Capital had already been named as interested, and Criteo has hired a bank to review options including a sale. A deal could be announced before year-end, but none is guaranteed and neither company has confirmed talks.",
+      "why_it_matters": "Criteo's retailer and publisher network and shopper data would give AppLovin's AXON engine web and commerce signals beyond in-app gaming, reshaping competition in commerce and retail media.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Databricks introduces CustomerLake Conversions to send value-based conversion signals to nine ad platforms",
+      "url": "https://www.databricks.com/blog/customerlake-conversions",
+      "source": "Databricks Blog",
+      "published": "2026-11-19",
+      "topic": "product",
+      "companies": [
+        "Databricks",
+        "Amazon Ads",
+        "Google",
+        "Meta",
+        "The Trade Desk",
+        "Microsoft Advertising",
+        "LinkedIn",
+        "Reddit",
+        "Snapchat",
+        "TikTok",
+        "Epsilon",
+        "Merkle",
+        "Omnicom"
+      ],
+      "summary": "Databricks added CustomerLake Conversions to its CustomerLake Campaign Agents product. Marketers can define value-based conversion signals (such as purchases from high-predicted-LTV customers) and send them, along with audiences, to nine launch ad platforms via Conversions API and reverse-ETL connectors, with results flowing back into Databricks. Epsilon, Merkle and Omnicom are launch agency partners; no availability date or pricing was given.",
+      "why_it_matters": "The data warehouse is becoming a direct supplier of conversion signals to every major walled garden and The Trade Desk, competing with CDPs, CAPI gateways, clean rooms and identity vendors for the first-party activation layer.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Attain named inaugural data partner for The Trade Desk's Open Measurement initiative",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3404658/0/en/attain-named-inaugural-data-partner-for-the-trade-desk-s-open-measurement-initiative.html",
+      "source": "GlobeNewswire (Attain press release)",
+      "published": "2026-11-17",
+      "topic": "partnerships",
+      "companies": [
+        "The Trade Desk",
+        "Attain"
+      ],
+      "summary": "Attain will supply opt-in consumer transaction data, covering more than 15 million directly connected consumers, as a core input to The Trade Desk's Open Measurement framework, due to launch later in Q4 2026. The companies have worked on it for nearly a year; methodology, pricing and exposure-to-purchase matching have not been disclosed.",
+      "why_it_matters": "The Trade Desk wants a purchase-based measurement standard outside the walled gardens, which could change how open-web and CTV media is credited against Amazon and Google and which data partners matter.",
+      "confidence": "high"
+    },
+    {
+      "headline": "AWS launches RTB Fabric Modules on AWS Marketplace, putting partner fraud filters and device data in the bid path",
+      "url": "https://ppc.land/aws-puts-fraud-filters-and-device-data-inside-the-ad-auction/",
+      "source": "PPC Land (citing AWS for Industries blog dated 2026-11-19)",
+      "published": "2026-11-20",
+      "topic": "product",
+      "companies": [
+        "AWS",
+        "Pixalate",
+        "ScientiaMobile (WURFL)",
+        "Picnic",
+        "Viant"
+      ],
+      "summary": "AWS made third-party modules for its RTB Fabric bidding network available through AWS Marketplace, letting DSPs, SSPs and publishers filter, enrich or observe bid requests in flight. Launch modules are Pixalate (invalid-traffic blocking and CTV show-level data), WURFL (device signals) and Picnic (inventory quality scoring), billed through AWS. Viant is quoted as a customer; pricing was not disclosed.",
+      "why_it_matters": "AWS is turning cloud infrastructure into a marketplace for bid-stream services, threatening standalone verification and enrichment vendors and moving Amazon deeper into the programmatic supply chain.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Microsoft and Salesforce announce Copilotforce, bringing Salesforce data and actions into Microsoft Copilot, Teams and Fabric",
+      "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+      "source": "Microsoft Source",
+      "published": "2026-11-17",
+      "topic": "partnerships",
+      "companies": [
+        "Microsoft",
+        "Salesforce",
+        "Accenture"
+      ],
+      "summary": "Announced at Ignite, Copilotforce adds a Salesforce-in-Copilot plugin (public preview), Sales Cloud inside Teams (pilot), and a two-way zero-copy link between Salesforce Data 360 and Microsoft Fabric. Pulling OneLake data into Data 360 is generally available; sharing Data 360 data into OneLake is in public preview. Accenture is the implementation partner.",
+      "why_it_matters": "Zero-copy links between CRM and the data cloud shift where first-party audience data is segmented and activated, though the deal is primarily sales/CRM-focused.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Vehicle rental services company Hertz to pay $1.55 million CCPA fine, adjust privacy practices",
+      "url": "https://privacy.ca.gov/2026/11/vehicle-rental-services-company-hertz-to-pay-1-55-million-ccpa-fine-adjust-privacy-practices/",
+      "source": "California Privacy Protection Agency",
+      "published": "2026-11-17",
+      "topic": "audience_data",
+      "companies": [
+        "Hertz",
+        "CC Filson Co.",
+        "Meta",
+        "Google",
+        "TikTok"
+      ],
+      "summary": "California's privacy agency fined Hertz $1.55 million because its Hertz, Dollar and Thrifty sites and apps ignored browser opt-out signals such as Global Privacy Control and made opting out unduly hard. Hertz must inventory and test its trackers quarterly and report opt-outs from browser signals. In a separate order, Filson must stop sharing data with ad tech companies until it certifies compliance.",
+      "why_it_matters": "California is actively penalizing companies for ignoring browser opt-out signals, and the Opt Me Out Act requires browsers to offer them from January 2027, so advertisers should expect less tracker and pixel data from California users.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Marketing Platform Drop: November",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-november/",
+      "source": "Google Marketing Platform Blog",
+      "published": "2026-11-18",
+      "topic": "partnerships",
+      "companies": [
+        "Google",
+        "Display & Video 360",
+        "Spotify",
+        "Pinterest",
+        "Loblaw"
+      ],
+      "summary": "Google's November update lets Display & Video 360 buyers in the U.S. and India use Google Audiences on Spotify video and audio inventory and adds programmatic Pinterest video and display inventory. Loblaw Advance audiences, with SKU-level closed-loop measurement in Canada, join the Commerce Media Suite alongside Walmart and Costco.",
+      "why_it_matters": "DV360 is adding premium supply and retail data to keep pace with Amazon DSP's run of supply deals.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Xnurta Expands MCP Capabilities to both Read and Write, Enabling AI Agents to Execute Advertising Campaigns Through Natural Language",
+      "url": "https://finance.yahoo.com/media-advertising/articles/xnurta-expands-mcp-capabilities-both-130000820.html",
+      "source": "Business Wire (via Yahoo Finance)",
+      "published": "2026-11-19",
+      "topic": "mcp",
+      "companies": [
+        "Xnurta",
+        "Amazon Ads",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "summary": "Xnurta upgraded its MCP server from read-only analytics to read-and-write, so Amazon advertisers can tell Claude or ChatGPT in plain language to change bids, budgets, keywords and targeting, or create campaigns from templates. Bid, budget and archive changes require human preview and confirmation. It is generally available for Sponsored Products, Sponsored Brands and Sponsored Display, with read-only Amazon DSP access planned for December.",
+      "why_it_matters": "Retail media MCP servers are moving from agents that report to agents that act, with human approval as the control, raising the bar for Pacvue, Topsort and Amazon's own Ads MCP server.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Future of TV Briefing: Everyone wants a clearer CTV bidstream, but who's required to provide it?",
+      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-everyone-wants-a-clearer-ctv-bidstream-but-whos-required-to-provide-it/",
+      "source": "Digiday",
+      "published": "2026-11-18",
+      "topic": "audience_data",
+      "companies": [
+        "CIMM",
+        "FreeWheel",
+        "OpenX"
+      ],
+      "summary": "CIMM surveyed 50 programmatic marketers and proposes a minimum set of signals in every CTV bid request (such as IP address, video placement and schain) plus public statements from ad tech firms on which signals they support. Only 8% of marketers said their DSPs always handle the signals they need. A voluntary pilot is planned without a start date.",
+      "why_it_matters": "Missing CTV bid-request signals weaken targeting, fraud checks and measurement; a baseline standard would give buyers leverage over SSPs and DSPs.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Nexxen and Gracenote partner to expand content-based targeting for CTV",
+      "url": "https://www.globenewswire.com/news-release/2026/11/19/3406600/0/en/nexxen-and-gracenote-partner-to-expand-content-based-targeting-for-ctv.html",
+      "source": "GlobeNewswire (Nexxen press release)",
+      "published": "2026-11-19",
+      "topic": "partnerships",
+      "companies": [
+        "Nexxen",
+        "Gracenote",
+        "Nielsen"
+      ],
+      "summary": "Gracenote's CTV content data is now built into Nexxen's SSP, letting advertisers target inventory by program-level attributes such as genre, mood, theme, rating, language, cast, and sports or news category. The segments are available now.",
+      "why_it_matters": "Together with the expanded Magnite deal the same week, Gracenote is becoming the common content-ID layer across CTV supply, making identity-free content targeting standard on the sell side.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Gracenote and Magnite expand partnership for content-based CTV ad targeting",
+      "url": "https://www.socialsamosa.com/industry-updates/gracenote-and-magnite-partnerhsip-content-based-ctv-ad-targeting-12816070",
+      "source": "Social Samosa",
+      "published": "2026-11-17",
+      "topic": "partnerships",
+      "companies": [
+        "Gracenote",
+        "Nielsen",
+        "Magnite"
+      ],
+      "summary": "Gracenote's content graph, covering about 58 million titles, turns advertiser criteria into content segments that Magnite uses to curate CTV inventory on SpringServe. Buyers receive deal IDs activatable through Magnite ClearLine or their own DSP, and a single live event can be packaged across several streaming services.",
+      "why_it_matters": "Program-level curation is becoming a standard currency for selling CTV, with SSPs competing on content metadata as well as audience data.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google adds Oklahoma and Alabama to its ad privacy tools, now 24 states",
+      "url": "https://ppc.land/google-adds-oklahoma-and-alabama-to-its-ad-privacy-tools-now-24-states/",
+      "source": "PPC Land",
+      "published": "2026-11-17",
+      "topic": "audience_data",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google named Oklahoma, Louisiana, Alabama and Vermont as the next states covered by its ads restricted data processing mode, which publishers can enable including via IAB's GPP string. AdSense state privacy messaging now covers 24 states, and under restricted mode Ad Manager stops behavioral ad serving and sends bidders non-personalized requests.",
+      "why_it_matters": "The state privacy patchwork keeps shrinking personalized supply, so behavioral-targeting buyers will see more non-personalized inventory in 2027.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Canvas Worldwide's Agentic Layer Helps Zillow Distinguish Real Renters From Dreamers",
+      "url": "https://www.adexchanger.com/ai/canvas-worldwides-agentic-layer-helps-zillow-distinguish-real-renters-from-dreamers/",
+      "source": "AdExchanger",
+      "published": "2026-11-18",
+      "topic": "mcp",
+      "companies": [
+        "Canvas Worldwide",
+        "Zillow",
+        "Dstillery"
+      ],
+      "summary": "Canvas Worldwide builds Zillow's renter audiences from partner behavioral data, including an MCP connection to Dstillery, which predicts which sites an audience will visit and when. Canvas's Audience+ tool works with its Talos agent to build custom audiences, with a human approving each optimization before it goes live.",
+      "why_it_matters": "It shows audience data providers plugging into agency AI agents through MCP, an early template for how third-party data will be bought and activated.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft Advertising expands MCP server query coverage in November product roundup",
+      "url": "https://ppc.land/microsoft-cuts-ads-per-page-35-in-its-new-discover-feed/",
+      "source": "PPC Land (covering the Microsoft Advertising blog's November roundup)",
+      "published": "2026-11-19",
+      "topic": "mcp",
+      "companies": [
+        "Microsoft Advertising"
+      ],
+      "summary": "Microsoft Advertising's November product roundup says its MCP server, which links Copilot, ChatGPT and Claude to advertiser accounts, can now answer more kinds of questions, including top-performing creative assets, conversion tracking health, targeting settings, policy reviews and account changes. All examples are read operations, and Microsoft does not say whether the server can now modify campaigns.",
+      "why_it_matters": "Another major search ad platform is widening AI agents' access to account data, keeping pace with Google, Amazon and Meta's ad MCP servers.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Cision MCP Brings Consumer Intelligence into Everyday Workflows",
+      "url": "https://newswire.ca/news-releases/cision-mcp-brings-consumer-intelligence-into-everyday-workflows-893711033.html",
+      "source": "PR Newswire / CNW (Cision press release)",
+      "published": "2026-11-19",
+      "topic": "mcp",
+      "companies": [
+        "Cision",
+        "Brandwatch"
+      ],
+      "summary": "Cision released the first version of Cision MCP, connecting supported AI tools and agents to its consumer intelligence data. The first release covers Brandwatch Consumer Research with Query Management, Quick Insights, Insights & Summaries, and Alerts, and Cision plans to extend MCP access to other products.",
+      "why_it_matters": "Social listening and consumer insight data can now feed directly into agent workflows for brand and agency planning without a separate dashboard.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Nippon Television Network Corporation Appoints PubMatic As Primary International Partner For Sugree Programmatic TV Advertising Platform",
+      "url": "https://www.marketscreener.com/news/nippon-television-network-corporation-appoints-pubmatic-as-primary-international-partner-for-sugree-ce785ed2dd8df524",
+      "source": "MarketScreener (S&P Capital IQ)",
+      "published": "2026-11-19",
+      "topic": "partnerships",
+      "companies": [
+        "PubMatic",
+        "Nippon TV"
+      ],
+      "summary": "Nippon TV named PubMatic the primary international partner for Sugree, Japan's first programmatic TV ad platform, making PubMatic the single contact point for overseas advertisers across North America, EMEA and APAC. PubMatic had been Sugree's Premier Partner since fiscal 2025.",
+      "why_it_matters": "Global buyers get easier programmatic access to premium Japanese broadcast inventory, strengthening PubMatic's international CTV position.",
+      "confidence": "high"
+    },
+    {
+      "headline": "CallRail Helps Advertisers Connect Amazon Ads Campaigns to Customer Leads and Optimize Ad Spend With New Integration",
+      "url": "https://www.prnewswire.com/news-releases/callrail-helps-advertisers-connect-amazon-ads-campaigns-to-customer-leads-and-optimize-ad-spend-with-new-integration-302943134.html",
+      "source": "PR Newswire (CallRail press release)",
+      "published": "2026-11-18",
+      "topic": "partnerships",
+      "companies": [
+        "CallRail",
+        "Amazon Ads"
+      ],
+      "summary": "CallRail now sends inbound calls, texts and form submissions to Amazon Ads as conversions, matched to eligible impressions across streaming TV, online video, audio and display. The offline signals also feed bidding and audience optimization for Performance+ campaigns.",
+      "why_it_matters": "Amazon Ads is pulling offline lead conversions into its AI bidding, helping it compete for local and services advertisers that don't sell on Amazon.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Soriana Media chooses Kevel to power its retail media network in Mexico",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3404987/0/en/soriana-media-chooses-kevel-to-power-its-retail-media-network-bringing-award-winning-ad-technology-to-mexican-retail.html",
+      "source": "GlobeNewswire (Kevel press release)",
+      "published": "2026-11-17",
+      "topic": "partnerships",
+      "companies": [
+        "Kevel",
+        "Soriana Media",
+        "Organizaci\u00f3n Soriana"
+      ],
+      "summary": "Soriana Media, the retail media network of one of Mexico's largest retailers, now runs on Kevel's API-first ad infrastructure, drawing on first-party data from more than 24 million customers and 760+ stores. Sponsored products, sponsored brands and display placements are live ahead of the holidays, with more formats planned for 2027.",
+      "why_it_matters": "Latin American retailers are building their own retail media stacks rather than buying turnkey platforms, and Kevel is winning infrastructure deals outside the US.",
+      "confidence": "high"
+    },
+    {
+      "headline": "InMobi launches InMobi Accelerate, a self-serve multi-agent ad platform for SMBs across Google, Meta, Microsoft, TikTok and ChatGPT Ads",
+      "url": "https://ppc.land/inmobi-lets-seven-ai-agents-run-small-firms-google-meta-and-chatgpt-ads/",
+      "source": "PPC Land",
+      "published": "2026-11-19",
+      "topic": "product",
+      "companies": [
+        "InMobi",
+        "Google",
+        "Meta",
+        "Microsoft",
+        "TikTok",
+        "OpenAI"
+      ],
+      "summary": "InMobi Accelerate (launched November 18) uses seven AI agents to plan, build, launch and optimize campaigns for SMBs and their agencies across five ad platforms, including ChatGPT Ads. Plans, creative and budgets require advertiser approval, results are measured via InMobi's pixel as 'True ROAS', and it is free to start.",
+      "why_it_matters": "It is an early third-party tool treating ChatGPT Ads as a standard channel next to Google and Meta, signaling a competitive category for agent-run cross-platform SMB buying.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Sky Media Brings Performance Capability to Addressable TV Advertising and Extends Premium Digital Network at 2027 Showcase",
+      "url": "https://podnews.net/press-release/sky-media-2027-showcase",
+      "source": "Podnews (Sky Media press release)",
+      "published": "2026-11-18",
+      "topic": "product",
+      "companies": [
+        "Sky Media",
+        "Platform Media",
+        "Goalhanger",
+        "1071 Media",
+        "YouTube"
+      ],
+      "summary": "Sky Media announced Outcomes Accelerator, in beta with full rollout in 2027, which plans addressable TV campaigns using data from 2,400 past campaigns and shifts delivery toward responding households mid-flight. Sky also signed three publishers, including Goalhanger, whose YouTube and Sky VOD inventory it will sell.",
+      "why_it_matters": "Addressable TV is being sold on outcomes with in-flight optimization, narrowing the gap with performance CTV from retail media and DSPs, while broadcasters bundle creator video with their own inventory.",
+      "confidence": "high"
+    },
+    {
+      "headline": "SOCi Launches MCP Server and Expands Integrations, Strengthening the Context Layer Behind Its Agentic Workforce",
+      "url": "https://www.prnewswire.com/news-releases/soci-launches-mcp-server-and-expands-integrations-strengthening-the-context-layer-behind-its-agentic-workforce-302946262.html",
+      "source": "PR Newswire (SOCi press release)",
+      "published": "2026-11-19",
+      "topic": "mcp",
+      "companies": [
+        "SOCi",
+        "Google",
+        "Meta",
+        "Yelp",
+        "Apple",
+        "Bing",
+        "Snowflake",
+        "Semrush",
+        "Adobe",
+        "Salesforce",
+        "Braze",
+        "Canva",
+        "Movable Ink"
+      ],
+      "summary": "SOCi, a localized marketing platform, made its MCP server generally available so MCP-capable AI assistants can call its platform and reporting tools. It also announced expanded integrations including Google, Meta, Snowflake, Salesforce, Braze, Canva and Semrush.",
+      "why_it_matters": "Multi-location marketing platforms are adopting MCP as the standard agent interface, shifting integration strategy from point-to-point connectors to agent-exposed tools.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Analytics cross-channel budgeting adds source platform dimensions",
+      "url": "https://ppc.land/ad-platforms-get-their-own-line-in-google-analytics-budget-plans/",
+      "source": "PPC Land (citing Google Analytics LinkedIn post dated 2026-11-19)",
+      "published": "2026-11-20",
+      "topic": "product",
+      "companies": [
+        "Google",
+        "Google Analytics",
+        "Meta",
+        "TikTok",
+        "Pinterest"
+      ],
+      "summary": "Google Analytics' cross-channel budgeting tool, in beta since January 2026, can now project and model budgets by individual ad platform instead of only broad channel groups. Cost data from Meta, TikTok and Pinterest arrives via native connectors; plans are estimates and don't change budgets in ad accounts.",
+      "why_it_matters": "Google is pushing GA4 toward cross-platform budget planning, including rivals' channels, edging closer to MMM and independent measurement vendors.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Samsung Ads unveils new CTV formats across Southeast Asia",
+      "url": "https://securitybrief.asia/story/samsung-ads-unveils-new-ctv-formats-across-southeast-asia",
+      "source": "SecurityBrief Asia",
+      "published": "2026-11-20",
+      "topic": "product",
+      "companies": [
+        "Samsung Ads",
+        "Magnite",
+        "Kantar"
+      ],
+      "summary": "At its Southeast Asia NewFront, Samsung Ads announced beta home-screen formats (Video Masthead and 3D Video) and Smart Outcomes optimization. Singapore home-screen inventory will open to programmatic buyers in H1 2027 through Magnite's SpringServe.",
+      "why_it_matters": "TV-maker home-screen inventory is becoming programmatically available through SSPs in APAC, adding another pre-content reach point for buyers.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Knotch launches Ace for Agents to make brand content consumable by AI search and personal agents",
+      "url": "https://www.prnewswire.com/news-releases/knotch-launches-ace-for-agents-to-help-brands-compete-in-the-age-of-ai-search--personal-agents-302942739.html",
+      "source": "PR Newswire (Knotch press release)",
+      "published": "2026-11-17",
+      "topic": "product",
+      "companies": [
+        "Knotch"
+      ],
+      "summary": "Ace for Agents breaks website content into modular pieces tagged by topic, audience, funnel stage and intent, and serves them to verified AI agents through supported CDNs while leaving the human-facing site unchanged. It also flags pages to optimize and tracks source-page changes.",
+      "why_it_matters": "AI search and agent optimization (GEO/AEO) is becoming its own martech category as brands try to control what AI agents see about them.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Profound brings its AI Marketer into Microsoft Teams and Microsoft 365",
+      "url": "https://www.globenewswire.com/news-release/2026/11/19/3406573/0/en/profound-brings-your-ai-marketer-into-microsoft-teams-and-microsoft-365.html",
+      "source": "GlobeNewswire (Profound press release)",
+      "published": "2026-11-19",
+      "topic": "partnerships",
+      "companies": [
+        "Profound",
+        "Microsoft"
+      ],
+      "summary": "Profound, an AI search visibility platform, launched a Teams integration where users @mention Profound to ask about AI-search visibility and citation share, then create and run agents. It also connects to SharePoint, OneDrive, Outlook and Work IQ and is sold through Microsoft Marketplace.",
+      "why_it_matters": "AI-search optimization tools are being embedded in enterprise productivity suites, suggesting AI-search visibility is becoming a standing marketing workflow.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Z2A Digital Acquires Lootably to Expand into Rewarded and Incentivized Markets",
+      "url": "https://prnewswire.com/news-releases/z2a-digital-acquires-lootably-to-expand-into-rewarded-and-incentivized-markets-302942246.html",
+      "source": "PR Newswire (company press release)",
+      "published": "2026-11-17",
+      "topic": "mna",
+      "companies": [
+        "Z2A Digital",
+        "Lootably"
+      ],
+      "summary": "Tel Aviv growth agency Z2A Digital bought Lootably, an Austin rewarded-advertising platform that lets publishers and developers monetize through paid surveys, app installs and milestone offers. Z2A plans to extend rewarded ads beyond gaming into utilities, ecommerce and other categories. Terms were not disclosed.",
+      "why_it_matters": "A small deal, but it shows agencies buying rewarded and offerwall inventory as a performance channel beyond gaming.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Nexxen and DISQO Continue Partnership, Strengthening Outcomes Measurement for More Informed Campaigns",
+      "url": "https://nexxen.com/nexxen-and-disqo-continue-partnership-strengthening-outcomes-measurement-for-more-informed-campaigns/",
+      "source": "Nexxen Newsroom",
+      "published": "2026-11-18",
+      "topic": "partnerships",
+      "companies": [
+        "Nexxen",
+        "DISQO"
+      ],
+      "summary": "Nexxen extended its brand lift and outcomes measurement partnership with DISQO and reported lifts above DISQO benchmarks for campaigns run from August 2024 to March 2026, including +305% ad awareness and +40% purchase intent. The figures are vendor-reported.",
+      "why_it_matters": "Independent brand-lift measurement is becoming a standard part of DSP and SSP sales pitches as buyers demand proof of outcomes.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Viasat launches VIA, a network-agnostic in-flight entertainment and advertising platform",
+      "url": "https://www.advanced-television.com/2026/11/19/viasat-launches-via-platform/",
+      "source": "Advanced Television",
+      "published": "2026-11-19",
+      "topic": "product",
+      "companies": [
+        "Viasat"
+      ],
+      "summary": "Viasat launched VIA, a cloud-based platform giving airlines live TV, on-demand content and FAST channels over any in-flight connectivity network. Built-in ad tech delivers ads in real time and can run as a managed service covering advertiser acquisition, campaign setup, billing and reporting.",
+      "why_it_matters": "In-flight screens are being packaged as programmable ad inventory, adding another closed environment for reaching travel and premium audiences.",
+      "confidence": "medium"
+    }
+  ]
+}
