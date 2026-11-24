@@ -1,0 +1,250 @@
+{
+  "date": "2026-11-24",
+  "window_start": "2026-11-20",
+  "stories": [
+    {
+      "headline": "Pinterest opens its inventory to Microsoft Advertising customers through a new integration",
+      "url": "https://newsroom.pinterest.com/en-au/news/pinterest-microsoft-advertising-integration-2026/",
+      "source": "Pinterest Newsroom",
+      "published": "2026-11-23",
+      "topic": "partnerships",
+      "companies": [
+        "Pinterest",
+        "Microsoft Advertising"
+      ],
+      "summary": "Eligible Microsoft Advertising campaigns can now bid on Pinterest's open-auction inventory in the home feed, search and related Pins, using their existing buying and measurement tools. Placement uses a custom contextual bidding model built on Pinterest search queries and first-party intent signals, launching first in North America, Australia and New Zealand.",
+      "why_it_matters": "Pinterest is now selling through outside platforms, after its October Magnite deal opened it to Amazon DSP, Google DV360 and Yahoo DSP, so walled-garden inventory is becoming available through more buying channels.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Meta ads is now available in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "published": "2026-11-21",
+      "topic": "mcp",
+      "companies": [
+        "Amazon Web Services",
+        "Meta",
+        "Amplitude"
+      ],
+      "summary": "AWS added a Meta ads connector to its Quick workplace AI assistant. The connector reaches Meta's ads MCP server, so users can pull insights, build catalogs, and create or edit Meta campaigns in plain language, and Quick asks for approval before any write action. It shipped in AWS's Nov 20 Quick update alongside an Amplitude MCP connector.",
+      "why_it_matters": "Meta's ads MCP server is now reachable from a hyperscaler's enterprise assistant (after Databricks), so campaign control is moving into general workplace AI tools rather than staying in Ads Manager.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Attentive MCP Launches on Snowflake Marketplace",
+      "url": "https://www.businesswire.com/news/home/20261123052252/en/",
+      "source": "Business Wire",
+      "published": "2026-11-23",
+      "topic": "mcp",
+      "companies": [
+        "Attentive",
+        "Snowflake"
+      ],
+      "summary": "Attentive put its MCP server on Snowflake Marketplace, so marketers can use Snowflake's AI tools to manage segments, build and edit campaigns and check performance next to sales and customer-value data already in Snowflake. Access follows Snowflake's role-based permissions, and higher-risk actions need human approval.",
+      "why_it_matters": "Audience segmentation and campaign activation are moving into the data warehouse through agents, making Snowflake a place where first-party data gets used instead of only stored.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Healthcare Ads Are Coming To ChatGPT",
+      "url": "https://www.adexchanger.com/marketers/healthcare-ads-are-coming-to-chatgpt/",
+      "source": "AdExchanger",
+      "published": "2026-11-24",
+      "topic": "partnerships",
+      "companies": [
+        "WebMD Ignite",
+        "WebMD",
+        "OpenAI"
+      ],
+      "summary": "WebMD Ignite, WebMD's healthcare enterprise division, now places ChatGPT ads for health systems and providers and works directly with OpenAI, whose policy now allows some lightly regulated healthcare ads case by case. It is testing about 100 creative variations with an academic medical center's cardiology division.",
+      "why_it_matters": "Specialist agencies are becoming approved partners for ChatGPT ads in regulated categories, hinting at how OpenAI may open sensitive verticals through intermediaries.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Nexxen and DISH Media partner to expand access to premium TV inventory",
+      "url": "https://stocktitan.net/news/NEXN/nexxen-and-dish-media-partner-expanding-access-to-premium-tv-5nrgxloaocp1.html",
+      "source": "GlobeNewswire (via StockTitan)",
+      "published": "2026-11-23",
+      "topic": "partnerships",
+      "companies": [
+        "Nexxen",
+        "DISH Media",
+        "EchoStar",
+        "Sling TV"
+      ],
+      "summary": "Nexxen's buyers can now buy DISH and Sling inventory, including live sports and entertainment, programmatically, with bidstream metadata showing where ads run. The deal targets regional and independent agencies and gives DISH Media a new demand source.",
+      "why_it_matters": "Pay-TV and vMVPD owners are looking beyond holding-company channels for demand, which puts mid-tier DSPs in a better position to get premium live-sports CTV supply.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Ampersand Is Offloading Its Indie Agency Business To Comcast And Spectrum Following Mass Layoffs",
+      "url": "https://www.adexchanger.com/tv-2/ampersand-is-offloading-its-indie-agency-business-to-comcast-and-spectrum-following-mass-layoffs/",
+      "source": "AdExchanger",
+      "published": "2026-11-20",
+      "topic": "partnerships",
+      "companies": [
+        "Ampersand",
+        "Comcast Advertising",
+        "Charter Spectrum Reach"
+      ],
+      "summary": "Ampersand, the TV ad platform, will hand its independent-agency business to Comcast Advertising and Spectrum Reach starting Jan. 1, 2027, after layoffs it didn't announce, and will focus on holding companies and political advertising. Clients reportedly got a memo about the change in October.",
+      "why_it_matters": "Indie agencies buying addressable linear TV will now deal with cable operators directly, showing the joint cable-sales model breaking apart.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google adds grocery Connected Apps to Search and Gemini via Universal Commerce Protocol",
+      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
+      "source": "Google Blog (The Keyword)",
+      "published": "2026-11-20",
+      "topic": "product",
+      "companies": [
+        "Google",
+        "Albertsons",
+        "Target",
+        "Experian"
+      ],
+      "summary": "Google is rolling out grocery Connected Apps (Albertsons, Safeway, Shaw's, Target) in U.S. Search and the Gemini app, built on its Universal Commerce Protocol, so shoppers can build an order and check out without leaving Google. Experian's credit and personal-loan tools are also coming to Search.",
+      "why_it_matters": "Agent-led checkout inside Google moves retail purchases away from retailers' own sites, which matters for retail media and commerce-data strategies.",
+      "confidence": "high"
+    },
+    {
+      "headline": "SureSignal Launches to Power AI Agentic Buying with Verified Independent Signal",
+      "url": "https://www.exchangewire.com/blog/2026/11/24/suresignal-launches-to-power-ai-agentic-buying-with-verified-independent-signal-2/",
+      "source": "ExchangeWire",
+      "published": "2026-11-24",
+      "topic": "product",
+      "companies": [
+        "SureSignal",
+        "FirstPartyCapital"
+      ],
+      "summary": "SureSignal, a FirstPartyCapital incubation, launched as a 'Super Signal Aggregator' that brings independent targeting and measurement signals from several providers into one integration, dashboard and contract, covering signal verification, delivery into buying platforms, and brand-lift and sales measurement. It is onboarding beta partners.",
+      "why_it_matters": "It packages third-party data and measurement signals for agent-driven buying, a new middle layer between data providers and DSPs.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Ads adds purchase signal annotations ('100+ sold last 30 days') to Shopping ads",
+      "url": "https://www.seroundtable.com/google-ads-purchase-signal-annotations-42587.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-11-23",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google published help documentation for purchase signal annotations, which put rounded recent-sales badges on eligible Shopping ads. Advertisers must report item-level sales through conversions with cart data, and offers must pass a privacy threshold.",
+      "why_it_matters": "Google is rewarding advertisers who share richer first-party conversion data with visible ad features, pushing more cart-level signal into its systems.",
+      "confidence": "high"
+    },
+    {
+      "headline": "YouTube adds 15 firms to its Creator Partnerships API",
+      "url": "https://ppc.land/youtube-adds-15-firms-to-its-creator-partnerships-api/",
+      "source": "PPC Land",
+      "published": "2026-11-23",
+      "topic": "partnerships",
+      "companies": [
+        "YouTube",
+        "Google",
+        "Traackr",
+        "GRIN",
+        "Social Native",
+        "StreamElements",
+        "Cafe24",
+        "iKala",
+        "Tars Tech",
+        "Skill Metaverse (Sandbox Network)",
+        "SAMY Isotype",
+        "Joli Berlin",
+        "Fair Influence",
+        "TECDO",
+        "TAGby",
+        "partnrUP",
+        "Featuring Corp."
+      ],
+      "summary": "YouTube for Business announced 15 new partners in its Creator Partnerships API ecosystem, mostly influencer-marketing and creator platforms. It follows Google's Nov 13 note that Display & Video 360 will let creators link videos to advertisers by code.",
+      "why_it_matters": "Google is building creator-marketing tools that can tie into its programmatic stack, putting pressure on standalone influencer platforms to integrate.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "LG Ad Solutions Expands Home Screen Verification Capabilities with DoubleVerify",
+      "url": "https://www.exchangewire.com/blog/2026/11/24/lg-ad-solutions-expands-home-screen-verification-capabilities-with-doubleverify/",
+      "source": "ExchangeWire",
+      "published": "2026-11-24",
+      "topic": "product",
+      "companies": [
+        "LG Ad Solutions",
+        "DoubleVerify"
+      ],
+      "summary": "DoubleVerify fraud and invalid-traffic verification is now available worldwide for LG Ad Solutions' Home Screen inventory, including Menu and other native IAB formats. LG says it is the first TV maker to offer DV verification on home-screen placements.",
+      "why_it_matters": "Independent verification makes TV home-screen ads easier to include in standard CTV buys that require it.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Microsoft Ads API adds messaging guidelines for generated ad copy",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-11/microsoft-ads-api-adds-messaging-guidelines-generated-ad-copy/",
+      "source": "PPC News Feed",
+      "published": "2026-11-23",
+      "topic": "product",
+      "companies": [
+        "Microsoft Advertising"
+      ],
+      "summary": "Microsoft Advertising added a MessagingRestrictions field to its Campaign Management API, letting advertisers set up to 40 custom guidelines of up to 300 characters each to steer AI-generated ad copy, alongside existing term exclusions.",
+      "why_it_matters": "Agencies get API-level brand-safety rules for AI-written ad copy that they can apply across many accounts.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "CoSchedule Launches Social Media MCP",
+      "url": "https://menafn.com/1112009239/Coschedule-Launches-Social-Media-MCP",
+      "source": "MENAFN (EIN Presswire release)",
+      "published": "2026-11-23",
+      "topic": "mcp",
+      "companies": [
+        "CoSchedule",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "summary": "CoSchedule launched an MCP connector that lets marketers plan, draft and schedule social posts and check social results from AI assistants such as Claude and ChatGPT, with scheduling only after the marketer approves a preview. It is available on every plan, including free.",
+      "why_it_matters": "Even small martech tools now ship MCP connectors on free plans, making MCP a basic expectation across the marketing stack.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Base acquires Rubiq to give companies customer context they can trust for AI",
+      "url": "https://baytobaynews.com/stories/base-acquires-rubiq-to-give-companies-customer-context-they-can-trust-for-ai-infrastructure-and-,365320",
+      "source": "GlobeNewswire (via Bay to Bay News)",
+      "published": "2026-11-20",
+      "topic": "mna",
+      "companies": [
+        "Base",
+        "Rubiq"
+      ],
+      "summary": "Base, an AI customer growth platform, bought Rubiq, whose knowledge graph combines CRM records, product usage, support tickets, surveys and emails. Rubiq's technology now runs the Customer Graph in Base's Orbit platform; terms were not disclosed.",
+      "why_it_matters": "AI agent platforms are buying first-party data unification tech, overlapping with what CDPs, identity graphs and clean rooms sell.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "SuiteDSP Advances AI-Powered Programmatic Buying with Smarter Real-Time Optimisation",
+      "url": "https://www.exchangewire.com/blog/2026/11/24/suitedsp-advances-ai-powered-programmatic-buying-with-smarter-real-time-optimisation/",
+      "source": "ExchangeWire (PressBox)",
+      "published": "2026-11-24",
+      "topic": "product",
+      "companies": [
+        "SuiteDSP"
+      ],
+      "summary": "SuiteDSP expanded its AI-driven optimization across CTV, video, native and display, with bidding that weighs supply quality and bidding conditions alongside campaign goals within a single real-time setup that includes supply-path controls.",
+      "why_it_matters": "Independent DSPs are adding supply-quality-aware AI bidding to compete with large platforms on accountable optimization.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Rosely Group acquires The Digital Voice",
+      "url": "https://www.exchangewire.com/blog/2026/11/24/digest-microsoft-brings-ads-to-bing-ai-overviews-human-security-disrupts-badbox-3-0-ad-fraud-botnet/",
+      "source": "ExchangeWire",
+      "published": "2026-11-24",
+      "topic": "mna",
+      "companies": [
+        "Rosely Group",
+        "The Digital Voice"
+      ],
+      "summary": "Rosely Group bought The Digital Voice, a PR agency specialising in adtech and martech clients; founder Julia Linehan becomes chief strategy officer. It is Rosely's second agency acquisition after Abbie M. and Lala Comms, and terms were not disclosed.",
+      "why_it_matters": "It is minor, but it shows consolidation among the specialist agencies that handle communications for adtech vendors.",
+      "confidence": "low"
+    }
+  ]
+}
