@@ -1,0 +1,314 @@
+{
+  "date": "2026-11-27",
+  "window_start": "2026-11-24",
+  "stories": [
+    {
+      "headline": "Ad Tech Briefing: Meta eyes CTV as AppLovin circles Criteo, signs of the squeeze on independent ad tech",
+      "url": "https://digiday.com/media-buying/ad-tech-briefing-meta-eyes-ctv-as-applovin-circles-criteo-signs-of-the-squeeze-on-independent-ad-tech/",
+      "source": "Digiday",
+      "published": "2026-11-24",
+      "topic": "mna",
+      "companies": [
+        "AppLovin",
+        "Criteo",
+        "Vista Equity Partners",
+        "Quinti Capital",
+        "Meta"
+      ],
+      "summary": "Digiday examines Reuters' Nov 17 report that AppLovin is in talks to buy Criteo, which has hired a bank to explore a sale after interest from Vista Equity and Quinti Capital. It contrasts AppLovin's 55% Q3 revenue growth with Criteo's 12% decline, argues Criteo's shopper data and retailer relationships are the prize, and reports Meta is exploring extending its audiences into third-party CTV inventory.",
+      "why_it_matters": "A sale to AppLovin would move one of the largest independent commerce-data and retail media assets inside a closed platform, leaving open-web buyers with fewer neutral data and identity partners.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.",
+      "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+      "source": "Walmart Corporate Newsroom",
+      "published": "2026-11-24",
+      "topic": "partnerships",
+      "companies": [
+        "Walmart",
+        "Meta"
+      ],
+      "summary": "Shoppers can now find, add to cart and buy Walmart Black Friday deals through Meta's Muse AI agent, with checkout inside the Muse conversation. Requests run through the Walmart Agent Gateway, and Agent Profiles let users set spending limits and approve purchases. Walmart says the Gateway will support more apps and agents.",
+      "why_it_matters": "Agent-led checkout at the largest US retailer moves product discovery away from search and sponsored-product slots, forcing retail media teams to work out how to sell visibility to AI agents.",
+      "confidence": "high"
+    },
+    {
+      "headline": "ChatGPT Ads Updates: Learn More CTA, Business Agents Beyond US & More Audience Metrics",
+      "url": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-11-25",
+      "topic": "product",
+      "companies": [
+        "OpenAI"
+      ],
+      "summary": "OpenAI added nine reach-based metrics to ChatGPT Ads Manager and the Ads API, including Reach, Frequency, Unique CTR, Unique CPC and Cost per 1,000 Reached. It also opened Business Agents to markets outside the US and added a default 'Learn more' CTA to single-image ads. OpenAI has not said how it counts a unique person.",
+      "why_it_matters": "Reach and frequency make ChatGPT Ads plannable for awareness budgets, but without a disclosed identity basis the numbers can't be reconciled with other platforms.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Teads Unifies CTV & Digital Buying In Next Generation Of Ad Manager",
+      "url": "https://bandt.com.au/teads-unifies-ctv-digital-buying-in-next-generation-of-ad-manager",
+      "source": "B&T",
+      "published": "2026-11-25",
+      "topic": "product",
+      "companies": [
+        "Teads",
+        "Anthropic",
+        "Google",
+        "Microsoft"
+      ],
+      "summary": "Teads launched the next version of Teads Ad Manager, combining CTV and digital buying with full-funnel measurement and AI copilots for planning and reporting. An open MCP layer connects Teads audience insights, reach forecasting and inventory discovery to Claude, Gemini Enterprise and Microsoft Copilot. Unified Performance is generally available; measurement, Strategy Builder, Control Hub and MCP are in closed beta, with wider access planned by end of 2026.",
+      "why_it_matters": "Another major sell-side platform is exposing its inventory and audience tools over MCP, making MCP support a baseline requirement for being reachable by agency AI planning agents.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon is buying ChatGPT ads while blocking OpenAI crawlers",
+      "url": "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/",
+      "source": "Digiday",
+      "published": "2026-11-24",
+      "topic": "partnerships",
+      "companies": [
+        "Amazon",
+        "OpenAI"
+      ],
+      "summary": "Amazon is running Black Friday ads on ChatGPT while blocking OpenAI's crawlers, so its ads can only link to Amazon search results rather than product pages, and ChatGPT identifies Amazon products and prices via third-party deal sites. An eMarketer analyst warns brands could end up paying twice for the same customer.",
+      "why_it_matters": "Amazon is restricting the data it shares with AI platforms while still buying their reach, which complicates attribution between retail media and conversational ads.",
+      "confidence": "high"
+    },
+    {
+      "headline": "AI agents linked to Amazon Ads get an optional upgrade on December 8",
+      "url": "https://ppc.land/ai-agents-linked-to-amazon-ads-get-an-optional-upgrade-on-december-8/",
+      "source": "PPC Land",
+      "published": "2026-11-25",
+      "topic": "mcp",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "From December 8, 2026, the Amazon Ads MCP Server will support MCP protocol version 2026-07-28 as an optional upgrade, dropping the session handshake and the Mcp-Session-Id header. Endpoints, tools, authentication and access controls are unchanged, and no retirement date has been set for older versions.",
+      "why_it_matters": "Amazon is keeping its ads MCP server current with the protocol, so agencies and tool vendors building agents on Amazon Ads should plan client and SDK upgrades now.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Trade Desk says direct connection lifted DAZN Media+ auction revenue 41%",
+      "url": "https://ppc.land/trade-desk-says-direct-connection-lifted-dazn-media-auction-revenue-41/",
+      "source": "PPC Land",
+      "published": "2026-11-25",
+      "topic": "audience_data",
+      "companies": [
+        "The Trade Desk",
+        "DAZN Media+",
+        "Foxtel",
+        "Kayo Sports",
+        "BINGE"
+      ],
+      "summary": "A Trade Desk case study says DAZN Media+ in Australia (Kayo, BINGE, Foxtel) grew biddable revenue 41% over 110 days after adopting UID2, connecting directly via OpenPath and joining the Sellers and Publishers 500+ marketplace, with 16x higher fill and 2.9x higher win rates. The vendor-reported figures do not isolate the effect of each change.",
+      "why_it_matters": "The Trade Desk is using premium publisher results to sell UID2 plus direct supply paths while SSPs and agencies question its supply-path defaults.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "LG lets DoubleVerify check its TV home screen ads for fraud",
+      "url": "https://ppc.land/lg-lets-doubleverify-check-its-tv-home-screen-ads-for-fraud/",
+      "source": "PPC Land",
+      "published": "2026-11-25",
+      "topic": "partnerships",
+      "companies": [
+        "LG Ad Solutions",
+        "DoubleVerify"
+      ],
+      "summary": "LG Ad Solutions expanded its DoubleVerify partnership to offer independent fraud and invalid-traffic verification on ads shown on LG smart TV home screens worldwide, including Menu ads, and says it is the first TV maker to do so. Pricing, technical method and accreditation status were not disclosed.",
+      "why_it_matters": "TV home screens are a growing, largely unverified CTV ad surface; third-party verification removes a barrier for buyers wary of TV-maker-owned inventory.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Sellforte MCP Now Generally Available, Bringing Incrementality to Ad Optimization Agents",
+      "url": "https://www.prnewswire.com/news-releases/sellforte-mcp-now-generally-available-bringing-incrementality-to-ad-optimization-agents-302948340.html",
+      "source": "PR Newswire",
+      "published": "2026-11-24",
+      "topic": "mcp",
+      "companies": [
+        "Sellforte",
+        "Finnish Design Shop",
+        "Intentio"
+      ],
+      "summary": "Sellforte made its MCP server generally available, letting assistants such as Claude and ChatGPT read incremental and marginal ROAS by campaign and ad set and run budget scenarios in its Media Optimizer, at no extra cost to customers. Finnish Design Shop and agency Intentio report answering more than 1,000 incrementality questions in Claude over 11 weeks.",
+      "why_it_matters": "Independent incrementality data inside AI agents gives buying agents an alternative source of truth to platform-reported ROAS.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Attentive MCP Launches on Snowflake Marketplace",
+      "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/attentive-mcp-launches-on-snowflake-marketplace/",
+      "source": "MarTech Series",
+      "published": "2026-11-24",
+      "topic": "mcp",
+      "companies": [
+        "Attentive",
+        "Snowflake"
+      ],
+      "summary": "Attentive's MCP server is now available on Snowflake Marketplace, letting marketers use Snowflake's AI tools or other compatible clients to check campaign and journey performance, build segments and campaigns, and draft copy. Higher-risk actions require human approval, and access is governed by Snowflake role-based controls.",
+      "why_it_matters": "Snowflake Marketplace is emerging as a distribution channel for martech MCP servers, putting the data warehouse at the center of how brand agents reach CRM and messaging tools.",
+      "confidence": "low"
+    },
+    {
+      "headline": "Omneky Launches the Always-On Omneky Agent, an Autonomous Agent That Creates, Launches, and Continuously Improves Ad Campaigns",
+      "url": "https://www.prnewswire.com/news-releases/omneky-launches-the-always-on-omneky-agent-an-autonomous-agent-that-creates-launches-and-continuously-improves-ad-campaigns-302949953.html",
+      "source": "PR Newswire",
+      "published": "2026-11-25",
+      "topic": "product",
+      "companies": [
+        "Omneky",
+        "Meta",
+        "Google",
+        "LinkedIn",
+        "TikTok",
+        "Pinterest",
+        "X",
+        "OpenAI"
+      ],
+      "summary": "Omneky released an always-on agent that turns a brief and brand assets into live ads, then monitors performance and refreshes creative and campaigns while marketers keep approval over budget and brand. It works across Meta, Google, LinkedIn, TikTok, Pinterest, X, YouTube and OpenAI Ads; Omneky says over $350M in annualized ad spend runs through its systems.",
+      "why_it_matters": "Independent creative-automation vendors are moving into agent-run, cross-platform campaign management, competing with platforms' built-in AI buying tools.",
+      "confidence": "high"
+    },
+    {
+      "headline": "No sale, no pay: Taboola links 60 brands with 21,000 creators",
+      "url": "https://ppc.land/no-sale-no-pay-taboola-links-60-brands-with-21-000-creators/",
+      "source": "PPC Land",
+      "published": "2026-11-25",
+      "topic": "partnerships",
+      "companies": [
+        "Taboola",
+        "Connexity",
+        "Howl"
+      ],
+      "summary": "Taboola's Connexity unit is connecting more than 60 brands with more than 21,000 creators from Howl, acquired by Taboola in August, on a pay-per-sale basis, with creators posting across X, YouTube, TikTok, Instagram, Discord and other platforms.",
+      "why_it_matters": "Performance ad tech is expanding into creator commerce and pricing on sales rather than impressions.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Ads Encourages Dynamically Scoring Conversion Values",
+      "url": "https://www.seroundtable.com/google-ads-dynamically-scoring-conversion-values-42609.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-11-25",
+      "topic": "audience_data",
+      "companies": [
+        "Google Ads"
+      ],
+      "summary": "Google Ads Liaison Ginny Marvin said advertisers should feed Smart Bidding dynamic, predictive conversion values such as CRM milestones, margin or predicted lifetime value, calling it how the system is designed to work rather than a hack.",
+      "why_it_matters": "Google is reinforcing that first-party value signals, not targeting settings, are the main lever for steering automated bidding.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Microsoft UET Adds clxid Click ID for Shopping Referrals",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-11/microsoft-uet-adds-clxid-click-id-for-shopping-referrals/",
+      "source": "PPC News Feed",
+      "published": "2026-11-24",
+      "topic": "audience_data",
+      "companies": [
+        "Microsoft Advertising"
+      ],
+      "summary": "Microsoft's Universal Event Tracking now appends a clxid parameter to commerce and product-listing referrals and stores it in a first-party _uetclxid cookie for up to 90 days, subject to consent.",
+      "why_it_matters": "It adds a new first-party click signal for Microsoft shopping conversions; advertisers must update URL parameter allowlists and consent settings or lose attribution.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Discord's December 15 policy names ad IDs it collects on sponsored content",
+      "url": "https://ppc.land/discords-december-15-policy-names-ad-ids-it-collects-on-sponsored-content/",
+      "source": "PPC Land",
+      "published": "2026-11-25",
+      "topic": "audience_data",
+      "companies": [
+        "Discord"
+      ],
+      "summary": "Discord's updated privacy policy, effective December 15, lists the mobile advertising IDs and click IDs it collects when users engage with sponsored content, plus conversion data received from partners, and adds a setting to limit personalized sponsored content.",
+      "why_it_matters": "Discord is laying the data groundwork for an ads business built on device IDs and conversion signals, making it a more measurable platform for buyers.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Magister Launches a Marketing MCP Server That Connects Claude, ChatGPT, Codex and Cursor to 85 Marketing Tools",
+      "url": "https://martechseries.com/sales-marketing/programmatic-buying/magister-launches-a-marketing-mcp-server-that-connects-claude-chatgpt-codex-and-cursor-to-85-marketing-tools/",
+      "source": "MarTech Series",
+      "published": "2026-11-25",
+      "topic": "mcp",
+      "companies": [
+        "Magister Marketing",
+        "Google",
+        "Meta",
+        "LinkedIn",
+        "TikTok",
+        "Shopify"
+      ],
+      "summary": "Magister Marketing launched a single MCP connector linking assistants such as Claude, ChatGPT, Codex, Cursor and Grok to 85 marketing integrations including GA4, Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads and Shopify, plus brand context. Actions that publish, send or spend require human approval, and credentials stay on Magister's servers.",
+      "why_it_matters": "MCP aggregators are competing with platforms' own MCP servers to become the default way smaller advertisers run campaigns from AI assistants.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Microsoft Expands MCP Capabilities for AI Assistants",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-11/microsoft-expands-mcp-capabilities-ai-assistants/",
+      "source": "PPC News Feed",
+      "published": "2026-11-27",
+      "topic": "mcp",
+      "companies": [
+        "Microsoft Advertising"
+      ],
+      "summary": "Microsoft has reportedly expanded its Advertising MCP server so assistants such as Copilot and ChatGPT can audit creative, check conversion tracking, handle policy violations and spot performance trends via natural-language queries. The only source is a LinkedIn post; no official Microsoft announcement was found.",
+      "why_it_matters": "Ad platforms are opening account data and conversion diagnostics to third-party AI agents through MCP.",
+      "confidence": "low"
+    },
+    {
+      "headline": "Google Merchant Center Ads Opportunities With New Features?",
+      "url": "https://www.seroundtable.com/google-merchant-center-ads-opportunities-42621.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-11-27",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google appears to be rolling out an 'Ads opportunities' tab in Merchant Center for Agencies that shows, across client accounts, which products aren't serving in ads and why, and lets agencies label high-potential, low-traffic products for Shopping campaigns. Google has not formally announced it.",
+      "why_it_matters": "A cross-client view of feed gaps helps agencies fix Shopping and Performance Max coverage at scale.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Tec-Do and Tencent Cloud Form Strategic Partnership to Help Businesses Unlock Global Growth with AI",
+      "url": "https://www.globenewswire.com/news-release/2026/11/27/3411050/0/en/tec-do-and-tencent-cloud-form-strategic-partnership-to-help-businesses-unlock-global-growth-with-ai.html",
+      "source": "GlobeNewswire",
+      "published": "2026-11-26",
+      "topic": "partnerships",
+      "companies": [
+        "Tec-Do",
+        "Tencent Cloud"
+      ],
+      "summary": "AI marketing firm Tec-Do signed a strategic partnership with Tencent Cloud covering marketing AI models, compute, Model-as-a-Service and Tencent's WorkBuddy agent ecosystem. Tec-Do says its Tec-Chi models, which power its Navos Pro marketing agent, already train and run on Tencent Cloud.",
+      "why_it_matters": "Chinese cross-border ad companies are building agentic media buying on domestic cloud and AI infrastructure.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "transcosmos introduces Profound, a leading AI marketing platform at the forefront of the global AI search market, to Japan ahead of others",
+      "url": "https://www.prnewswire.com/news-releases/transcosmos-introduces-profound-a-leading-ai-marketing-platform-at-the-forefront-of-the-global-ai-search-market-to-japan-ahead-of-others-302950010.html",
+      "source": "PR Newswire",
+      "published": "2026-11-24",
+      "topic": "partnerships",
+      "companies": [
+        "transcosmos",
+        "Profound"
+      ],
+      "summary": "Japanese agency transcosmos adopted Profound, which tracks brand visibility in AI search, as the measurement foundation for its trans-GEO service; more than 50 companies adopted trans-GEO before its official launch.",
+      "why_it_matters": "Agencies are packaging AI-search visibility (GEO) services on third-party measurement tools, creating a new budget line alongside SEO and paid search.",
+      "confidence": "high"
+    },
+    {
+      "headline": "AI Marketing Platform Angler AI Scales Its Customer Foundation Model After Early Customers See Up to 4x Lift in Omnichannel ROAS",
+      "url": "https://www.globenewswire.com/news-release/2026/11/25/3409971/0/en/ai-marketing-platform-angler-ai-scales-its-customer-foundation-model-after-early-customers-see-up-to-4x-lift-in-omnichannel-roas.html",
+      "source": "GlobeNewswire",
+      "published": "2026-11-25",
+      "topic": "audience_data",
+      "companies": [
+        "Angler AI",
+        "Meta",
+        "Google"
+      ],
+      "summary": "Angler AI is expanding availability of its Customer Foundation Model, which predicts customer value and sends it to ad platforms via a predictive conversions API. The company claims up to a 4x lift in omnichannel ROAS without disclosing sample sizes.",
+      "why_it_matters": "More vendors are packaging predicted-value signals for platform bidding as ad platforms push value-based optimization.",
+      "confidence": "low"
+    }
+  ]
+}
