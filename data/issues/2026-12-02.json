@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-02",
+  "window_start": "2026-11-27",
+  "stories": [
+    {
+      "headline": "Nielsen Completes Acquisition of DoubleVerify",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001819928/000110465926132642/tm2630612d1_ex99-1.htm",
+      "source": "Nielsen/DoubleVerify press release (SEC 8-K Exhibit 99.1)",
+      "published": "2026-11-30",
+      "topic": "mna",
+      "companies": [
+        "Nielsen",
+        "DoubleVerify"
+      ],
+      "summary": "Nielsen closed its all-cash purchase of DoubleVerify at $13.60 per share, an enterprise value of about $2.15B. DV is now private, keeps its brand and runs separately from Nielsen's other businesses under CEO Mark Zagorski.",
+      "why_it_matters": "The dominant TV currency now owns one of the two big independent verification providers, so buyers will question how neutral verification remains, which opens room for IAS and newer rivals.",
+      "confidence": "high"
+    },
+    {
+      "headline": "The Trade Desk Launches Open Measurement, Offering Free Independent Measurement for Every Ad Impression",
+      "url": "https://investors.thetradedesk.com/news-and-events/news/news-details/2026/The-Trade-Desk-Launches-Open-Measurement-Offering-Free-Independent-Measurement-for-Every-Ad-Impression/default.aspx",
+      "source": "The Trade Desk (press release)",
+      "published": "2026-12-01",
+      "topic": "product",
+      "companies": [
+        "The Trade Desk",
+        "Snowflake",
+        "Attain",
+        "Circana",
+        "Mutinex"
+      ],
+      "summary": "The Trade Desk launched Open Measurement, a free, always-on service in North America that measures every impression using outside data partners. Attain, Circana and Mutinex supply purchase and conversion data, matched in Snowflake Data Clean Rooms, and the default attribution moves from last-touch to multitouch. AdExchanger reports that partners must make their data free to all TTD advertisers.",
+      "why_it_matters": "Making independent outcome measurement free and the default puts direct pressure on walled gardens that grade their own results, and it gives measurement vendors a new model: free data in exchange for access to the DSP's customers.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Acast Acquires Libsyn To Offer Greater Scale For US Podcast Advertisers",
+      "url": "https://www.adexchanger.com/audio/acast-acquires-libsyn-to-offer-greater-scale-for-us-podcast-advertisers/",
+      "source": "AdExchanger",
+      "published": "2026-12-01",
+      "topic": "mna",
+      "companies": [
+        "Acast",
+        "Libsyn"
+      ],
+      "summary": "Acast is buying podcast host Libsyn for an enterprise value of about $103M, adding more than 60,000 shows and 4,000 advertisers. Closing is expected by the end of 2026, followed by about 18 months of tech integration.",
+      "why_it_matters": "The deal makes Acast the largest pure-play US podcast platform and gives it more programmatic audio supply as audio competes for performance budgets.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Koddi Buys Subjective To Expand Into CTV And Fix CTV's Data Gap",
+      "url": "https://www.adexchanger.com/streamlined/koddi-buys-subjective-to-expand-into-ctv-and-fix-ctvs-data-gap/",
+      "source": "AdExchanger",
+      "published": "2026-12-01",
+      "topic": "mna",
+      "companies": [
+        "Koddi",
+        "Subjective"
+      ],
+      "summary": "Commerce media platform Koddi is acquiring Subjective, a 2024-founded CTV ad-decisioning startup whose AI agents match first-party data to inventory, plan media and optimize campaigns. Terms were not disclosed, and CEO Lindsay Silver joins Koddi as a VP.",
+      "why_it_matters": "Commerce media networks are buying agentic decisioning to carry shopper data into CTV, where about 24% of programmatic inventory still can't be measured.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Awin Acquires Upfluence As Affiliate Marketing Converges On The Creator Economy",
+      "url": "https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/",
+      "source": "AdExchanger",
+      "published": "2026-11-30",
+      "topic": "mna",
+      "companies": [
+        "Awin",
+        "Upfluence"
+      ],
+      "summary": "Affiliate network Awin acquired influencer marketing platform Upfluence, which has a network of about 14M creators. Terms were not disclosed, and Awin plans to bring influencer and affiliate reporting together.",
+      "why_it_matters": "Affiliate and creator spend are being measured and paid on one performance basis, which puts pressure on standalone influencer platforms.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon Ads to Support Newer AI Connection Protocol Starting December 8",
+      "url": "https://martech.news/p/amazon-ads-mcp-protocol-update-december-2026",
+      "source": "MarTech Daily (martech.news)",
+      "published": "2026-11-27",
+      "topic": "mcp",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "From December 8, 2026, the beta Amazon Ads MCP Server will accept the stateless MCP spec version 2026-07-28, which has no session handshake. Moving to it is optional, no retirement date has been set for older versions, and endpoints, tools and authentication stay the same.",
+      "why_it_matters": "Stateless requests make AI agents connected to Amazon Ads easier to scale and more reliable, which makes production agent integrations with a major ad platform more practical.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "MiQ Adds Circana Transaction Intelligence Signals to Sigma, Creating the Most Connected Buying Intelligence Offering in Programmatic",
+      "url": "https://martechseries.com/sales-marketing/programmatic-buying/miq-adds-circana-transaction-intelligence-signals-to-sigma-creating-the-most-connected-buying-intelligence-offering-in-programmatic/",
+      "source": "MarTech Series (Business Wire release)",
+      "published": "2026-12-02",
+      "topic": "audience_data",
+      "companies": [
+        "MiQ",
+        "Circana"
+      ],
+      "summary": "MiQ expanded its Circana integration in Sigma from about 3M to 20M shopper households, based on 1.6B verified purchase transactions. Advertisers can benchmark against competitors, segment buyers by loyalty and purchase frequency, and activate audiences across DSPs, retail media networks and the open web.",
+      "why_it_matters": "Purchase data is becoming a standard input to programmatic planning, and Circana now appears both here and as a launch partner for The Trade Desk's Open Measurement.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Truthset says ID Max lifts match rates by 40% to 200%",
+      "url": "https://ppc.land/truthset-says-id-max-lifts-match-rates-by-40-to-200/",
+      "source": "PPC Land",
+      "published": "2026-12-01",
+      "topic": "audience_data",
+      "companies": [
+        "Truthset",
+        "Snowflake",
+        "Databricks",
+        "AWS",
+        "PMG"
+      ],
+      "summary": "Truthset launched ID Max, a usage-based identity service that validates, resolves and expands customer files against a graph of about 300M people and grades each link from AAA to B. It runs inside Snowflake, Databricks and AWS and is priced per validated match. The claimed 40% to 200% match-rate lift has not been independently checked.",
+      "why_it_matters": "It turns identity quality into something buyers can audit and price, challenging legacy onboarders like LiveRamp while LiveRamp is in the middle of its Publicis acquisition.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google expands AI search click data to publishers globally",
+      "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/",
+      "source": "Digiday",
+      "published": "2026-12-01",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google is adding click data from AI Overviews and AI Mode to Search Console for publishers worldwide, along with topic-level query groups and a dashboard covering web, social and video. The rollout comes ahead of a December 3 deadline from the UK CMA.",
+      "why_it_matters": "Publishers can finally measure how much traffic AI search sends them, which feeds directly into their AI licensing talks and supply strategy.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Teads Makes Every Screen Accountable with Cint Brand Lift Validation in Teads Ad Manager",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412841/0/en/teads-makes-every-screen-accountable-with-cint-brand-lift-validation-in-teads-ad-manager.html",
+      "source": "GlobeNewswire (Teads press release)",
+      "published": "2026-12-01",
+      "topic": "partnerships",
+      "companies": [
+        "Teads",
+        "Cint"
+      ],
+      "summary": "Teads built Cint's Brand Lift Study tools natively into Teads Ad Manager, with tagless study setup and daily brand lift reporting across web and CTV. It is generally available worldwide for managed-service campaigns.",
+      "why_it_matters": "Daily brand lift inside the buying tool lets advertisers adjust cross-screen campaigns mid-flight instead of waiting for post-campaign studies.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Postmedia Announces Partnership with Apple for Siri AI",
+      "url": "https://bnnbloomberg.ca/press-releases/2026/12/01/postmedia-announces-partnership-with-apple-for-siri-ai",
+      "source": "Business Wire (via BNN Bloomberg)",
+      "published": "2026-12-01",
+      "topic": "partnerships",
+      "companies": [
+        "Postmedia",
+        "Apple"
+      ],
+      "summary": "Canadian publisher Postmedia signed a commercial deal letting Apple use journalism from its 110+ brands in responses from the new Siri AI for Canadian users.",
+      "why_it_matters": "Licensing deals between publishers and AI platforms are becoming a revenue line alongside advertising, and they show where publisher content is turning up inside AI assistants.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Egg Strategy and Narrative Partner to Show Brands What Actually Drives Purchase",
+      "url": "https://www.prnewswire.com/news-releases/egg-strategy-and-narrative-partner-to-show-brands-what-actually-drives-purchase-302953182.html",
+      "source": "PR Newswire",
+      "published": "2026-12-01",
+      "topic": "mcp",
+      "companies": [
+        "Narrative I/O",
+        "Egg Strategy",
+        "Snowflake"
+      ],
+      "summary": "Insights firm Egg Strategy uses Narrative's data marketplace, which draws on more than 60 providers, to find consumers whose actual purchases changed and then survey them. Narrative's MCP server cut data matching from manual file transfers to under 10 minutes, and Narrative can run natively in Snowflake.",
+      "why_it_matters": "It is a real-world example of MCP-based data collaboration, joining observed purchase data with research rather than relying on stated intent or synthetic audiences.",
+      "confidence": "high"
+    },
+    {
+      "headline": "New Google Ads Featured Actions",
+      "url": "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-12-01",
+      "topic": "product",
+      "companies": [
+        "Google Ads"
+      ],
+      "summary": "Google Ads documented 'featured actions', a banner shown on the advertiser's own site to visitors arriving from a Search ad in the Google app. It offers an automatically chosen contact option such as Call, WhatsApp or Request demo, is on by default for eligible lead-gen campaigns, and tracks conversions without extra tags.",
+      "why_it_matters": "Google is now inserting interface elements onto advertisers' landing pages by default, extending its control and conversion tracking past the click.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Betterment faces lawsuit claiming it tracked visitors who rejected cookies",
+      "url": "https://ppc.land/betterment-faces-lawsuit-claiming-it-tracked-visitors-who-rejected-cookies/",
+      "source": "PPC Land",
+      "published": "2026-12-01",
+      "topic": "audience_data",
+      "companies": [
+        "Betterment",
+        "Google",
+        "Meta",
+        "TikTok",
+        "Pinterest"
+      ],
+      "summary": "A class action filed November 30 in federal court in Manhattan (Iwasaki v. Betterment) alleges Betterment sent visitor data to ad platform pixels. It says Google Ads and DoubleClick tags kept firing after visitors clicked 'Reject All'. The platforms are named as data recipients, not defendants.",
+      "why_it_matters": "It is another lawsuit testing whether consent banners actually stop ad signals from leaving a site, which raises the legal risk of client-side pixels.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "M&A For The Holidays; Mars Is A Pet Care Brand Now (item: Fuse Media acquires mit\u00fa)",
+      "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-01122026/",
+      "source": "AdExchanger (citing Adweek)",
+      "published": "2026-12-02",
+      "topic": "mna",
+      "companies": [
+        "Fuse Media",
+        "mit\u00fa"
+      ],
+      "summary": "Latino-owned Fuse Media bought mit\u00fa, a social and digital media brand for English-first and bilingual US Latinos, in what Adweek describes as an eight-figure cash-and-equity deal. Fuse says the combined company reaches more than 40M US Hispanics.",
+      "why_it_matters": "Multicultural media sellers are consolidating as advertisers cut partner lists, which affects how strategists plan and buy for Hispanic audiences.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Mundial Media Signs First-Look Connected TV Partnership with Olympusat's FreeTV",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-mundial-media-signs-first-look-connected-tv-partnership-with-olympusats-freetv",
+      "source": "Business Wire (via FinancialContent)",
+      "published": "2026-12-01",
+      "topic": "partnerships",
+      "companies": [
+        "Mundial Media",
+        "Olympusat",
+        "FreeTV"
+      ],
+      "summary": "Mundial Media gets first-look, priority access to designated US CTV inventory on FreeTV, Olympusat's free ad-supported Spanish-language streaming service. It will place ads by genre and context with its Cadmus AI engine, without cookies or device IDs.",
+      "why_it_matters": "Exclusive first-look deals for Hispanic CTV audiences show that curated, identity-free contextual packages are an alternative to buying on open exchanges.",
+      "confidence": "high"
+    },
+    {
+      "headline": "SureSignal Signs Brand Metrics as First Signal Partner to Power Mid- to Upper-Funnel Measurement",
+      "url": "https://www.exchangewire.com/blog/2026/12/02/suresignal-signs-brand-metrics-as-first-signal-partner-to-power-mid-to-upper-funnel-measurement/",
+      "source": "ExchangeWire",
+      "published": "2026-12-02",
+      "topic": "partnerships",
+      "companies": [
+        "SureSignal",
+        "Brand Metrics",
+        "FirstPartyCapital"
+      ],
+      "summary": "SureSignal, a signal aggregator incubated by FirstPartyCapital and still in beta, named Brand Metrics its first signal and measurement partner. Brand lift and sales uplift results will feed back into how SureSignal weights its signal mix on each campaign.",
+      "why_it_matters": "Feeding cookieless brand lift results back into signal selection points to signal-orchestration layers competing with traditional data marketplaces.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Magister Marketing Launches Free AEO Audit for ChatGPT and AI Search Readiness",
+      "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/magister-marketing-launches-free-aeo-audit-for-chatgpt-and-ai-search-readiness",
+      "source": "MarTech Series",
+      "published": "2026-12-02",
+      "topic": "product",
+      "companies": [
+        "Magister Marketing"
+      ],
+      "summary": "Magister released a free audit that grades how ready a website is for AI search, checking crawler access, llms.txt, structured data and answer-first content. Each finding becomes a task in the brand's marketing plan that Magister's agent can complete with approval, including through its MCP connector from Claude and ChatGPT.",
+      "why_it_matters": "It shows martech tools using MCP to carry out work from inside the AI assistants marketers already use, with a human approving changes before they go live.",
+      "confidence": "medium"
+    }
+  ]
+}
