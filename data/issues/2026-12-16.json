@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-16",
+  "window_start": "2026-12-12",
+  "stories": [
+    {
+      "headline": "Amazon lets AI agents create and delete advertising audiences",
+      "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "mcp",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "On December 10 Amazon added tools that create, update and delete audiences to its Ads MCP server, alongside six beta Audiences operations in Ads API v1. Query and lookalike audiences work across Sponsored Products, Brands, Display, TV and Amazon DSP, while dataset, behavioral and event-based audiences are DSP-only. Deleting an audience can't be undone.",
+      "why_it_matters": "Agents can now build and remove audiences in Amazon's ad stack, not just read data, so buyers need approval and governance controls for agent actions that touch audiences.",
+      "confidence": "high"
+    },
+    {
+      "headline": "OpenAI Taps BlueMedia, Meetsocial, Tec-Do to Sell ChatGPT Ads",
+      "url": "https://aiweekly.co/alerts/openai-taps-bluemedia-meetsocial-tec-do-to-sell-chatgpt-ads",
+      "source": "AI Weekly (citing Bloomberg)",
+      "published": "2026-12-15",
+      "topic": "partnerships",
+      "companies": [
+        "OpenAI",
+        "BlueMedia (BlueFocus)",
+        "Meetsocial Group",
+        "Tec-Do"
+      ],
+      "summary": "OpenAI confirmed it works with three Chinese agencies to sell ChatGPT ads to Chinese advertisers targeting users outside mainland China. Bloomberg reported that ChatGPT ads were running almost 20% behind OpenAI's Q4 ad target.",
+      "why_it_matters": "OpenAI is widening ChatGPT ad sales through resellers and cross-border agencies to close a revenue gap before its IPO, which puts pressure on Meta and Google's export-advertiser business.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "New York Times enters AI content partnership with Google",
+      "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+      "source": "Engadget",
+      "published": "2026-12-15",
+      "topic": "partnerships",
+      "companies": [
+        "The New York Times",
+        "Google"
+      ],
+      "summary": "The NYT added a multiyear AI content licensing deal to its existing Google partnership. Google can train models on Times text and show summaries and excerpts in its AI products. Financial terms were not disclosed.",
+      "why_it_matters": "It sets a benchmark for publisher\u2013AI licensing as AI answers cut search referrals, which shifts publisher revenue away from ad-supported traffic.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google puts checkout inside US YouTube ads, on phones and TVs",
+      "url": "https://ppc.land/google-puts-checkout-inside-us-youtube-ads-on-phones-and-tvs/",
+      "source": "PPC Land",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "Google",
+        "YouTube",
+        "Shopify",
+        "Salesforce",
+        "BigCommerce",
+        "Stripe"
+      ],
+      "summary": "Google is rolling out Google Pay checkout inside US YouTube ads on mobile and CTV, built on its Universal Commerce Protocol. It works with Demand Gen and Performance Max campaigns bought in Google Ads or DV360, using Merchant Center feeds. Google announced it on December 10; this article was published December 15.",
+      "why_it_matters": "Shoppable CTV ads with built-in checkout make YouTube a direct-response channel and put pressure on retail media and other CTV sellers that measure sales.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Woolworths hack halts brands' digital ads before Christmas",
+      "url": "https://ppc.land/woolworths-hack-halts-brands-digital-ads-before-christmas/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "audience_data",
+      "companies": [
+        "Woolworths Group",
+        "Cartology",
+        "Coles"
+      ],
+      "summary": "A breach of Woolworths' customer database (about 14 million Australian records, including Everyday Rewards card numbers) led its retail media arm Cartology to pause all onsite, offsite and loyalty media in Australia and New Zealand and take its self-serve Ads Manager offline. Only in-store and shopping-centre screens kept running.",
+      "why_it_matters": "It shows a retail media network built on loyalty data can be switched off overnight by a security incident, which is a concentration risk buyers should plan for.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Nielsen Brings Cross-Platform Ad Intelligence To Microsoft Properties",
+      "url": "https://tvnewscheck.com/business/article/nielsen-brings-cross-platform-ad-intelligence-to-microsoft-properties/",
+      "source": "TV News Check",
+      "published": "2026-12-14",
+      "topic": "partnerships",
+      "companies": [
+        "Nielsen",
+        "Microsoft Advertising"
+      ],
+      "summary": "Nielsen ONE Ads now measures deduplicated reach and frequency for Microsoft Advertising campaigns on Bing, MSN, Edge, Outlook and Microsoft Casual Games, across CTV, mobile and desktop. Both companies say it is available now.",
+      "why_it_matters": "Microsoft gets independent reach numbers it can show to TV-style planners, though inventory and market coverage are not specified.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer's market",
+      "url": "https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/",
+      "source": "Digiday",
+      "published": "2026-12-15",
+      "topic": "mna",
+      "companies": [
+        "Magnite",
+        "Yospace",
+        "RTL Deutschland",
+        "Zeta Global",
+        "Tealium",
+        "Publicis Groupe",
+        "LiveRamp",
+        "The Trade Desk"
+      ],
+      "summary": "Digiday reads Magnite's purchase of Yospace from RTL Deutschland and Zeta Global's deal for Tealium (up to $725M) as signs of what ad tech M&A will look like in 2027: margin pressure pushing smaller vendors to sell, with buyers holding the upper hand. It also says The Trade Desk is looking at acquisitions more actively and rival holding companies have cooled on LiveRamp since Publicis bought it.",
+      "why_it_matters": "Expect cheaper deals for point solutions in 2027, especially in CTV ad insertion and first-party data, and shifting trust as neutral vendors become agency-owned.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Kochava's MCP in TikTok's Agentic Hub has 19 tools that let AI change data",
+      "url": "https://ppc.land/kochavas-mcp-in-tiktoks-agentic-hub-has-19-tools-that-let-ai-change-data",
+      "source": "PPC Land",
+      "published": "2026-12-15",
+      "topic": "mcp",
+      "companies": [
+        "Kochava",
+        "TikTok"
+      ],
+      "summary": "An analysis of the Kochava for Advertisers MCP (announced Dec 11), listed in TikTok's Agentic Hub as a third-party measurement server. Assistants can read attribution and LTV data and, once permitted, change campaigns, trackers, postbacks and attribution settings; 19 of 50 documented tools write or delete, with no vendor-side approval step or change log.",
+      "why_it_matters": "Measurement vendors are opening write access to attribution settings through agents, creating governance and data-integrity risk for teams that rely on that attribution.",
+      "confidence": "high"
+    },
+    {
+      "headline": "January 2027: the month Amazon's ad numbers will stop matching 2026",
+      "url": "https://ppc.land/january-2027-the-month-amazons-ad-numbers-will-stop-matching-2026/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "audience_data",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Free Amazon Marketing Cloud queries on Amazon's first-party paid signals end on 31 December 2026, with no 2027 pricing published. Other January changes include viewable-only store display impressions (expected about 63% lower) and AMC new-to-brand columns that include modeled conversions.",
+      "why_it_matters": "Clean-room analysis budgets and year-over-year benchmarks on Amazon both need resetting for 2027.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Websites that ignore a browser privacy setting face an eight-state sweep",
+      "url": "https://ppc.land/websites-that-ignore-a-browser-privacy-setting-face-an-eight-state-sweep/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "audience_data",
+      "companies": [
+        "California Attorney General",
+        "CalPrivacy",
+        "Connecticut Attorney General",
+        "Minnesota Attorney General",
+        "Delaware Attorney General"
+      ],
+      "summary": "A bipartisan group of state regulators led by California, Connecticut, Minnesota and Delaware is contacting businesses whose sites don't appear to honour Global Privacy Control and other opt-out preference signals. The sweep was announced 9\u201310 December; California requires browsers to offer the signal from 1 January 2027.",
+      "why_it_matters": "Honouring opt-out signals is becoming an enforced requirement, which will shrink shareable and saleable audiences on US web traffic.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Why Dentsu's iProspect sees PMPs taking 70% of programmatic spend for some clients",
+      "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/",
+      "source": "Digiday",
+      "published": "2026-12-16",
+      "topic": "audience_data",
+      "companies": [
+        "Dentsu",
+        "iProspect",
+        "Index Exchange",
+        "Chalice",
+        "Hilton",
+        "SWYM.ai"
+      ],
+      "summary": "iProspect expects private marketplaces to exceed 70% of programmatic spend for some clients in 2027. It is testing SSP 'containers' that score impressions using audience, CRM and other first-party data before bid requests reach the DSP, citing a Hilton test with Index Exchange and Chalice.",
+      "why_it_matters": "Audience matching and first-party data decisions are moving from the DSP to the SSP, changing where data partners have to plug in.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Last Names Are A Bad Way To Find Hispanic TV Viewers",
+      "url": "https://www.adexchanger.com/streamlined/last-names-are-a-bad-way-to-find-hispanic-tv-viewers/",
+      "source": "AdExchanger",
+      "published": "2026-12-15",
+      "topic": "audience_data",
+      "companies": [
+        "TelevisaUnivision",
+        "iSpot",
+        "EDO",
+        "NIQ",
+        "Truthset",
+        "Omnicom Media"
+      ],
+      "summary": "TelevisaUnivision launched Vista, an agentic AI ad platform built on its household graph, which it says covers 94% of US Spanish-speaking households. Vista extends the graph from planning into activation, in-flight reporting and optimisation, with iSpot, EDO and NIQ as measurement partners.",
+      "why_it_matters": "Owned identity graphs for specific audiences are being pitched as more accurate than third-party segments that infer ethnicity from surnames.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Madison & Wall cuts a partnership with Comvergence, puts media data on steroids",
+      "url": "https://digiday.com/media/madison-wall-cuts-a-partnership-with-comvergence-puts-media-data-on-steroids/",
+      "source": "Digiday",
+      "published": "2026-12-14",
+      "topic": "partnerships",
+      "companies": [
+        "Madison & Wall",
+        "Comvergence",
+        "Lazer Technologies"
+      ],
+      "summary": "Brian Wieser's Madison & Wall is combining its media spend data (900 publishers, 53 countries) with Comvergence's advertiser billings data to show advertiser spend by channel, launching in the US in January with 11 more markets planned. The firm is also launching an AI portal built on its own MCP server.",
+      "why_it_matters": "Combined spend and billings data, plus MCP access for AI agents, gives sellers, agencies and investors a more detailed view of where advertiser budgets go.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Ads shows retailers what each brand spends, but not on what",
+      "url": "https://ppc.land/google-ads-shows-retailers-what-each-brand-spends-but-not-on-what/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "product",
+      "companies": [
+        "Google Ads",
+        "Shopee",
+        "Noon",
+        "Myntra",
+        "Zepto"
+      ],
+      "summary": "A new 'Advertising partners' report in Google Ads' commerce media tools shows allowlisted retailers each brand's account-level cost, impressions, clicks and conversions, with no campaign drill-down. Brands link to retailers through Data Manager; ten retailers are live, none in the US.",
+      "why_it_matters": "Google is building its own retailer-brand data-sharing layer, competing with retail media networks' offsite programs.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Hidden Valley Ranch paid 27% less per streaming ad using Walmart data",
+      "url": "https://ppc.land/hidden-valley-ranch-paid-27-less-per-streaming-ad-using-walmart-data/",
+      "source": "PPC Land",
+      "published": "2026-12-15",
+      "topic": "partnerships",
+      "companies": [
+        "Magnite",
+        "Walmart Connect",
+        "Yahoo DSP",
+        "Clorox",
+        "OMD",
+        "VIZIO"
+      ],
+      "summary": "Walmart Connect shopper audiences were matched to streaming TV inventory through Magnite ClearLine Curation and bought in Yahoo DSP, with closed-loop sales reporting. A Hidden Valley Ranch campaign on VIZIO reported 27% lower CPMs and 26% more add-to-carts versus the brand's prior campaigns (no control group).",
+      "why_it_matters": "Retail first-party audiences are reaching open-market CTV through SSP-side curation instead of the retailer's own DSP.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Picnic Joins Index Cloud, Bringing Impression-Level Decisioning to Programmatic Supply",
+      "url": "https://www.exchangewire.com/blog/2026/12/15/picnic-joins-index-cloud-bringing-impression-level-decisioning-to-programmatic-supply/",
+      "source": "ExchangeWire",
+      "published": "2026-12-15",
+      "topic": "partnerships",
+      "companies": [
+        "Picnic",
+        "Index Exchange"
+      ],
+      "summary": "Picnic is now an Index Cloud partner and runs its PIQ quality-scoring technology inside Index Exchange's SSP, scoring each bid request against more than 100 signals. The integration is live across Index supply and supports Optimised PMPs.",
+      "why_it_matters": "SSPs are opening their pipes to third-party curation and decisioning code, moving supply-path optimization onto the sell side.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google pilots Search ads for people who are just looking, Nick Fox says",
+      "url": "https://ppc.land/google-pilots-search-ads-for-people-who-are-just-looking-nick-fox-says/",
+      "source": "PPC Land",
+      "published": "2026-12-12",
+      "topic": "product",
+      "companies": [
+        "Google Ads",
+        "Google"
+      ],
+      "summary": "Google's SVP of Knowledge and Information said on 7 December that Google has begun piloting Search ads for early, exploratory questions, a stage where it has never had an ad product. No documentation, format, markets or pricing have been published.",
+      "why_it_matters": "Selling ads against browsing-stage queries would push Search targeting from purchase-intent keywords toward AI-matched exploratory signals.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Vault Integrates With Hightouch to Unlock Privacy-Safe TV Measurement for Warehouse-Native Advertisers",
+      "url": "https://www.manilatimes.net/2026/12/14/tmt-newswire/globenewswire/vault-integrates-with-hightouch-to-unlock-privacy-safe-tv-measurement-for-warehouse-native-advertisers/2489830",
+      "source": "GlobeNewswire (via The Manila Times)",
+      "published": "2026-12-14",
+      "topic": "audience_data",
+      "companies": [
+        "Vault",
+        "Infra.tv",
+        "Tatari",
+        "Hightouch",
+        "Experian",
+        "Snowflake",
+        "Databricks"
+      ],
+      "summary": "Infra.tv's TV clean room Vault now connects to Hightouch, so advertisers can send outcomes like purchases and signups from Snowflake, BigQuery or Databricks into TV measurement without custom ETL. Events are matched to more than 200M CTV IDs through Experian.",
+      "why_it_matters": "TV outcome measurement is moving into the advertiser's own data warehouse instead of running on vendor-held data.",
+      "confidence": "high"
+    },
+    {
+      "headline": "People Inc. is turning its publisher authority into an AI visibility business",
+      "url": "https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/",
+      "source": "Digiday",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "People Inc.",
+        "Omnicom Media"
+      ],
+      "summary": "People Inc. is selling Imprint, a service that creates clearly labeled sponsored editorial content with brands so they show up in AI-generated answers, after testing it with more than a dozen clients. It is also testing disclosed sponsored listings inside commerce articles.",
+      "why_it_matters": "Publishers are turning AI visibility into a paid ad product, so brands can buy it from publishers as well as from AI platforms.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google Ads Rolls Out Four AI Max Updates This Week",
+      "url": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "Google Ads"
+      ],
+      "summary": "Google announced four AI Max changes: filters to find campaigns using AI Max or text customization, a banner steering advertisers to Final URL suffixes, links from search terms and asset reports to live landing pages, and faster-acting text guidelines. A Final URL expansion filter is coming soon.",
+      "why_it_matters": "Google is giving advertisers more ways to audit AI Max, addressing complaints that automated search campaigns are a black box.",
+      "confidence": "high"
+    },
+    {
+      "headline": "IAB Tech Lab proposes 47 new labels for the content ads run beside",
+      "url": "https://ppc.land/iab-tech-lab-proposes-47-new-labels-for-the-content-ads-run-beside/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "audience_data",
+      "companies": [
+        "IAB Tech Lab",
+        "GumGum"
+      ],
+      "summary": "IAB Tech Lab opened draft Content Taxonomy 3.2 for comment, growing the list from 704 to 751 categories, adding sub-categories under Crime, Disasters and Law, and including about 12,000 words of definitions written for both human and LLM classifiers. Comments close 8 January 2027.",
+      "why_it_matters": "As ID-based signals fade, this taxonomy underpins contextual targeting and brand-safety signals in bid requests.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Dollar General Media Network Partners with Big Happy to Bring Cinematic 3D DOOH to Advertisers",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-dollar-general-media-network-partners-with-big-happy-to-bring-cinematic-3d-dooh-to-advertisers",
+      "source": "Business Wire (via FinancialContent)",
+      "published": "2026-12-15",
+      "topic": "partnerships",
+      "companies": [
+        "Dollar General Media Network",
+        "Big Happy"
+      ],
+      "summary": "DGMN is extending its in-store campaigns to Big Happy's 3D DOOH screens near its 21,000+ US stores, using Dollar General customer profiles for targeting and measuring results against sales and store visits.",
+      "why_it_matters": "Retail media networks are moving offsite into DOOH with closed-loop sales measurement, competing for upper-funnel budgets.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon gives all API developers control of DSP cross-campaign ad caps",
+      "url": "https://ppc.land/amazon-gives-all-api-developers-control-of-dsp-cross-campaign-ad-caps/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Amazon moved its DSP frequency group and frequency group association APIs into open beta for all Amazon Ads API developers (per a 9 December release note), letting developers set frequency caps across campaigns or advertiser accounts in code.",
+      "why_it_matters": "Third-party tools and agents can now control how often an audience sees ads across a whole Amazon DSP account.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "PostcardMania Launches MCP Server, Bringing AI to Direct Mail",
+      "url": "https://prnewswire.com/news-releases/postcardmania-launches-mcp-server-bringing-ai-to-direct-mail-302967347.html",
+      "source": "PR Newswire",
+      "published": "2026-12-15",
+      "topic": "mcp",
+      "companies": [
+        "PostcardMania",
+        "PCM Integrations"
+      ],
+      "summary": "PostcardMania launched an MCP server through PCM Integrations that lets AI assistants build mailing lists by location, homeownership, age and income, check audience sizes and pricing, preview designs, and approve and launch direct-mail campaigns, with printing and postage handled by PostcardMania.",
+      "why_it_matters": "Agentic buying now reaches offline channels, so an AI assistant could plan and run direct mail alongside digital media.",
+      "confidence": "high"
+    },
+    {
+      "headline": "CoSchedule Launches Marketing MCP",
+      "url": "https://www.einpresswire.com/article/961981413/coschedule-launches-marketing-mcp",
+      "source": "EIN Presswire",
+      "published": "2026-12-15",
+      "topic": "mcp",
+      "companies": [
+        "CoSchedule"
+      ],
+      "summary": "CoSchedule released Marketing MCP, letting Claude, ChatGPT, Gemini, Perplexity, Grok and Microsoft Copilot plan and manage marketing projects, tasks and campaigns in its calendar. Nothing is created, changed or deleted until a marketer approves a preview in the chat; it is included on all plans.",
+      "why_it_matters": "Work-management martech is becoming agent-actionable, and the preview-then-approve step is a useful pattern for keeping humans in control.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Freebuff Raises $13.3 Million to Challenge Tech Giants With Ad-Funded AI Apps",
+      "url": "https://www.pymnts.com/startups/2026/freebuff-raises-13-million-dollars-challenge-tech-giants-with-ad-funded-ai-apps/",
+      "source": "PYMNTS",
+      "published": "2026-12-15",
+      "topic": "mna",
+      "companies": [
+        "Freebuff",
+        "Standard Capital"
+      ],
+      "summary": "Freebuff raised a $13.3M Series A led by Standard Capital ($15M total). Its free AI coding agent, chat and assistant are ad-funded, with ads making up 92% of revenue at a roughly $7M annualized run rate; its 'agentic ads' have the agent suggest advertised products to build into projects.",
+      "why_it_matters": "Early money is backing ads inside AI agents, a new placement type that platforms and advertisers will need to learn to buy and measure.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Live Sports, Ad Tech Fuel 2026 Media M&As",
+      "url": "https://tvnewscheck.com/business/article/live-sports-ad-tech-fuel-2026-media-mas/",
+      "source": "TVNewsCheck (republished from MediaPost)",
+      "published": "2026-12-15",
+      "topic": "mna",
+      "companies": [
+        "PwC"
+      ],
+      "summary": "PwC's year-end report finds media and entertainment made up most of 2026's deal value in a selective M&A market, with live sports and ad tech leading. Consolidation in ad tech, measurement and creator platforms is squeezing smaller standalone vendors.",
+      "why_it_matters": "A macro view of consolidation useful for judging vendor risk and leverage in 2027 contract talks.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Regulators clear Amazon of a 2019 data complaint. noyb takes them to court",
+      "url": "https://ppc.land/regulators-clear-amazon-of-a-2019-data-complaint-noyb-takes-them-to-court/",
+      "source": "PPC Land",
+      "published": "2026-12-16",
+      "topic": "audience_data",
+      "companies": [
+        "Amazon Ads",
+        "noyb"
+      ],
+      "summary": "Austria's data protection authority, following a binding Luxembourg draft, dismissed a 2019 complaint that Amazon gave an incomplete copy of a customer's data; noyb has appealed. The decision records that Amazon's access replies list the ad audiences a customer was placed in and which advertisers supplied them.",
+      "why_it_matters": "GDPR access requests can expose which advertisers and audiences a platform has linked to a person, a transparency risk for advertisers uploading audience data.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Keen Integrates Reach and Frequency Planning Into Keen Plan with the Launch of Keen Audience",
+      "url": "https://finance.yahoo.com/media-advertising/articles/keen-integrates-reach-frequency-planning-163100137.html",
+      "source": "Business Wire (via Yahoo Finance)",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "Keen Decision Systems"
+      ],
+      "summary": "Keen Decision Systems added Keen Audience to its marketing mix planning product, letting planners model reach and frequency alongside financial return, import third-party audience data, and compare budgets optimized for reach, financial results, or a blend.",
+      "why_it_matters": "It brings audience reach planning and mix-model financial planning into one tool, a combination agencies usually stitch together by hand.",
+      "confidence": "high"
+    },
+    {
+      "headline": "RZR Global Launches RZR Radar Suite to Rewrite the Rules of Programmatic Retargeting",
+      "url": "https://finance.yahoo.com/media-advertising/articles/rzr-global-launches-rzr-radar-140000248.html",
+      "source": "GlobeNewswire (via Yahoo Finance)",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "RZR Global",
+        "AppsFlyer",
+        "Adjust",
+        "Singular"
+      ],
+      "summary": "RZR Global launched Radar Suite, predictive app retargeting products that sort users into up to 16 audiences with revenue at risk, using only the brand's own MMP data from AppsFlyer, Adjust or Singular. Gaming and QSR/retail versions are live; subscription and fintech versions enter beta in early 2027.",
+      "why_it_matters": "App retargeting is moving from simple active/lapsed segments to bidding on predicted value without a new SDK.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Adxe Launches AI Platform That Uses Ad Images and Headlines to Guide Real-Time Bids",
+      "url": "https://www.prnewswire.com/news-releases/adxe-launches-ai-platform-that-uses-ad-images-and-headlines-to-guide-real-time-bids-302967366.html",
+      "source": "PR Newswire",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "Adxe"
+      ],
+      "summary": "Australian ad tech company Adxe launched a self-serve native and display buying platform whose neural networks score each ad's image and headline before bidding and predict clicks and conversions by audience, device and time of day. It includes AI Studio for creative and a purchase-tracking pixel.",
+      "why_it_matters": "Bid decisions are starting to use creative content as an input, not just audience signals.",
+      "confidence": "high"
+    },
+    {
+      "headline": "DataQuark introduces AI tools for marketing budget allocation and market selection",
+      "url": "https://www.socialsamosa.com/industry-updates/dataquark-introduces-ai-tools-for-marketing-budget-market-selection-12912022",
+      "source": "Social Samosa",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "DataQuark",
+        "LS Digital"
+      ],
+      "summary": "LS Digital's DataQuark launched two agentic products: Atlas, which recommends budget moves between campaigns within set limits, and AreaIQ, which scores cities and regions using Google Maps, Ads, Analytics and Business Profile data. It also added automated data preparation to its AdAlchemy mix-modeling product.",
+      "why_it_matters": "Agencies are packaging agentic budget and geo-planning tools on top of mix models, competing with independent planning vendors.",
+      "confidence": "high"
+    },
+    {
+      "headline": "INVIDI and Transvision Partner to Unlock New Advertising Revenue Opportunities Across Indonesia's Streaming Market",
+      "url": "https://newshub.medianet.com.au/2026/12/invidi-and-transvision-partner-to-unlock-new-advertising-revenue-opportunities-across-indonesias-streaming-market/186694/",
+      "source": "Business Wire (via Medianet)",
+      "published": "2026-12-14",
+      "topic": "partnerships",
+      "companies": [
+        "INVIDI Technologies",
+        "Transvision (PT Indonusa Telemedia)",
+        "CubMu"
+      ],
+      "summary": "Transvision is deploying INVIDI's Pulse SSP and ad server plus the Fuse SDK on its CubMu streaming service, offering open marketplace, PMP, preferred and programmatic guaranteed access, with Fuse inserting mid-roll ads into live linear streams.",
+      "why_it_matters": "Addressable-TV vendors are winning streaming deals in Southeast Asia, opening new programmatic CTV supply in the region.",
+      "confidence": "high"
+    },
+    {
+      "headline": "China's standards body counts ad IDs and 'likes' as personal information",
+      "url": "https://ppc.land/chinas-standards-body-counts-ad-ids-and-likes-as-personal-information/",
+      "source": "PPC Land",
+      "published": "2026-12-13",
+      "topic": "audience_data",
+      "companies": [
+        "TC260",
+        "China Electronics Standardization Institute"
+      ],
+      "summary": "China's national cybersecurity standards committee published a guide for identifying personal information with 36 worked examples; advertising identifiers, likes, interest tags and installed-app lists can count as personal information. No penalties or effective date are set.",
+      "why_it_matters": "Mobile IDs and behavioural signals used in Chinese ad targeting now clearly fall under personal-information rules, raising compliance work.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "YPF launches retail media network YPF Play",
+      "url": "https://www.el-fondo.com/en/news/ypf-launches-retail-media-network-ypf-play",
+      "source": "El Fondo (citing El Cronista)",
+      "published": "2026-12-15",
+      "topic": "product",
+      "companies": [
+        "YPF",
+        "Brand Plus"
+      ],
+      "summary": "Argentine energy company YPF launched YPF Play, a retail media network spanning its service stations, FULL convenience stores and mobile app (3M+ monthly users), using YPF consumer data for targeting and measurement, with Brand Plus handling ad sales.",
+      "why_it_matters": "Non-traditional retailers in Latin America are building retail media networks from their own data and physical locations.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Cookies are shaky at the best of times, says Microsoft's ad privacy lead",
+      "url": "https://ppc.land/cookies-are-shaky-at-the-best-of-times-says-microsofts-ad-privacy-lead/",
+      "source": "PPC Land",
+      "published": "2026-12-15",
+      "topic": "audience_data",
+      "companies": [
+        "Microsoft Advertising",
+        "Prebid",
+        "Google"
+      ],
+      "summary": "Paul Farrow, who led Microsoft Advertising's Ad Selection API, told The ADOTAT Show that cookies are an unreliable identity signal and that the cookieless API project did not succeed. The interview was recorded earlier and published 14 December.",
+      "why_it_matters": "A browser-side privacy API lead calling cookies 'shaky' undercuts deterministic-match assumptions in identity and measurement products.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Pri0r1ty Intelligence signs three-year AI advertising deal",
+      "url": "https://share-talk.com/pri0r1ty-intelligence-signs-three-year-ai-advertising-deal",
+      "source": "Share Talk",
+      "published": "2026-12-15",
+      "topic": "partnerships",
+      "companies": [
+        "Pri0r1ty Intelligence Group",
+        "Halfspace",
+        "Mediaby"
+      ],
+      "summary": "Pri0r1ty's Halfspace signed a three-year exclusive licence with Mediaby to white-label its omnichannel media-buying platform for sports organizations in the UK and UAE, combined with Halfspace's Compass ID audience data and Advisor AI assistant. First customers are expected in early 2027.",
+      "why_it_matters": "Vertical, white-labelled AI buying stacks are being packaged for rights holders who want to activate their own fan data.",
+      "confidence": "medium"
+    }
+  ]
+}
