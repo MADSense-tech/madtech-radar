@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-18",
+  "window_start": "2026-12-16",
+  "stories": [
+    {
+      "headline": "AppLovin To Acquire Criteo For $1.5 Billion",
+      "url": "https://www.adexchanger.com/commerce/applovin-to-acquire-criteo-for-1-5-billion/",
+      "source": "AdExchanger",
+      "published": "2026-12-16",
+      "topic": "mna",
+      "companies": [
+        "AppLovin",
+        "Criteo"
+      ],
+      "summary": "AppLovin made a binding all-cash offer of $27.50 per share for Criteo, about $1.5B in equity value (about $1.2B net of cash), funded from cash on hand. The offer is set up as a put option that Criteo can exercise once it finishes its French works-council consultation and moves its incorporation to the US. Closing is expected in mid-2027, subject to regulatory and shareholder approval. AdExchanger's follow-up analysis names EU regulators as the main hurdle and Criteo's shopper identity graph as the real prize.",
+      "why_it_matters": "Criteo's commerce data, identity graph and roughly 17,000 performance advertisers would feed AppLovin's Axon engine, turning a mobile-first player into a major open-web and commerce media competitor, though EU antitrust review is a real risk.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
+      "url": "https://salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era",
+      "source": "Salesforce Newsroom",
+      "published": "2026-12-16",
+      "topic": "mcp",
+      "companies": [
+        "Salesforce",
+        "OpenAI",
+        "Contentful"
+      ],
+      "summary": "Salesforce added MCP support across Marketing Cloud Next, Marketing Cloud Engagement, Palmata and Contentful, so outside AI tools can work with brand insights, content and campaign workflows. It also put 15 Marketing Cloud skills into beta in its ChatGPT plugin and made Campaign Agent generally available in Marketing Cloud Next.",
+      "why_it_matters": "A major marketing cloud is now reachable through MCP, so campaign work can start outside Salesforce's own interface, which raises governance questions about permissions, approvals and audit trails when actions begin in third-party agents.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+      "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "source": "Adobe Newsroom",
+      "published": "2026-12-16",
+      "topic": "product",
+      "companies": [
+        "Adobe",
+        "Meta"
+      ],
+      "summary": "Adobe added agent-facing tools to Adobe CX Enterprise: Personal Agent Optimization, new Experience Manager Sites Optimizer features that find where AI agents get stuck, generated agent skills, and a Commerce Business Agent that lets brands recognize AI shopping agents and control which products, prices and offers they see. The tools use the Personal Agent Protocol, which Meta's Muse agent also uses. Adobe reported that LLM-driven retail traffic rose 91% year over year on Cyber Monday.",
+      "why_it_matters": "Adobe is treating AI shopping agents as their own audience and intent signal, and its backing of a protocol other than MCP alongside Meta points to a new 'agent experience' layer in the martech stack.",
+      "confidence": "high"
+    },
+    {
+      "headline": "From Discovery to Decision, Sam's Club Connect Helps Brands Inspire What Members Choose Next",
+      "url": "https://corporate.walmart.com/about/samsclub/news/2026/12/sams-club-connect-in-club-showcase-media",
+      "source": "Walmart / Sam's Club corporate newsroom",
+      "published": "2026-12-16",
+      "topic": "audience_data",
+      "companies": [
+        "Sam's Club Connect",
+        "Walmart",
+        "Meta"
+      ],
+      "summary": "Sam's Club Connect, formerly Sam's Club MAP, launched offsite retargeting on Facebook and Instagram. Brands can build custom audiences from members' SamsClub.com activity and track attributed orders, sales and ROAS. It also introduced In-Club Showcase Media, five in-store video and display formats, with wider club testing planned for early 2027.",
+      "why_it_matters": "Another retail media network is sending its first-party shopper audiences into Meta with closed-loop attribution, which pulls offsite budgets toward walled gardens and away from open-web DSPs.",
+      "confidence": "high"
+    },
+    {
+      "headline": "NBCUniversal Touts New Social Connections Ahead Of CES",
+      "url": "https://www.adexchanger.com/tv/nbcuniversal-touts-new-social-connections-ahead-of-ces/",
+      "source": "AdExchanger",
+      "published": "2026-12-16",
+      "topic": "audience_data",
+      "companies": [
+        "NBCUniversal",
+        "Meta",
+        "TikTok",
+        "YouTube"
+      ],
+      "summary": "NBCU is extending Live Total Impact, which retargets viewers exposed to ads during live events, to TikTok and Meta. It also launched Viral Moments, a social and search trend tool that places ads next to viral NBCU clips, along with Fandom First first-in-break packaging and scene-level contextual targeting for on-demand. NBCU's reported results, including a 146% conversion lift, come from its own data with no stated methodology.",
+      "why_it_matters": "A major TV seller is using its exposure data as a retargeting audience on social platforms, which further blurs the line between TV audience data and performance activation ahead of the 2027 upfronts.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon now tells advertisers' software which publishers rejected an ad",
+      "url": "https://ppc.land/amazon-now-tells-advertisers-software-which-publishers-rejected-an-ad/",
+      "source": "PPC Land",
+      "published": "2026-12-17",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Amazon Ads opened a read-only Moderation API v1 in open beta (release note dated Dec 16). It returns ad review results for Sponsored Products, Sponsored Brands, Sponsored Display and Amazon DSP, including each publisher's rejection and the exact text, image region or video second that triggered it. It can't fix, appeal or resubmit ads.",
+      "why_it_matters": "Exposing per-publisher review results through an API lets tools and agents diagnose and route around DSP ad rejections automatically.",
+      "confidence": "high"
+    },
+    {
+      "headline": "DOOH Goes Native: Displayce Opens its Technology to Every Ad Tech Platform",
+      "url": "https://www.exchangewire.com/blog/2026/12/17/dooh-goes-native-displayce-opens-its-technology-to-every-ad-tech-platform/",
+      "source": "ExchangeWire (PressBox)",
+      "published": "2026-12-17",
+      "topic": "mcp",
+      "companies": [
+        "Displayce",
+        "TikTok",
+        "Olyzon",
+        "Locala",
+        "Values.media",
+        "Spark Foundry"
+      ],
+      "summary": "Displayce's DOOH Agentic Suite can now connect over MCP to any ad tech platform's agents, with APIs also available. Partner platforms can resell its DOOH inventory (2M+ screens in 80 countries) under their own client relationships, with reconciled reporting in their own dashboards. Existing integrations include TikTok's Out-of-Phone programme, Olyzon and Locala.",
+      "why_it_matters": "It's an early case of a channel specialist using MCP to become a wholesale supply layer that agents can reach directly and that CTV, social and retail media platforms can bundle into their own offerings.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "TripleLift Reports 115% Commerce Media Growth and 61% CTV Growth in 2026",
+      "url": "https://www.prnewswire.com/news-releases/triplelift-reports-115-commerce-media-growth-and-61-ctv-growth-in-2026-302970817.html",
+      "source": "PR Newswire (TripleLift)",
+      "published": "2026-12-17",
+      "topic": "product",
+      "companies": [
+        "TripleLift",
+        "Amazon Ads",
+        "Walmart Connect",
+        "The Trade Desk",
+        "Google DV360"
+      ],
+      "summary": "In its 2026 year-in-review, TripleLift detailed TL Spark (an AI agent layer covering supply, creative, audience and measurement), TL Direct for building curated deals across web, mobile and CTV, and CTV Pause Ad formats certified on Amazon DSP and supported in DV360 and The Trade Desk. Live Sports and Run of Network CTV deals became available through Walmart Connect in Q4.",
+      "why_it_matters": "It shows SSPs moving into curation, AI-agent tooling and retail media tie-ups, and TripleLift says it plans to open API-based access for partners and AI agents in 2027.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon Marketing Cloud now turns IP addresses into anonymous user IDs",
+      "url": "https://ppc.land/amazon-marketing-cloud-now-turns-ip-addresses-into-anonymous-user-ids/",
+      "source": "PPC Land",
+      "published": "2026-12-17",
+      "topic": "audience_data",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "AMC Data Upload (ADU 2.0) now accepts hashed or plaintext IPv4 and IPv6 addresses as an identity column. AMC matches them to an anonymous user_id and then drops the raw IPs so they can't be queried. Eligibility, match rates and consent handling aren't documented, and the underlying Amazon release note is dated Oct 15.",
+      "why_it_matters": "IP-based matching gives advertisers without emails or hashed PII a way to join conversion data to Amazon's clean room, but it raises consent and accuracy questions.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Open-source AdLoop brings LinkedIn Ads into AI chats, its 4th ad platform",
+      "url": "https://ppc.land/open-source-adloop-brings-linkedin-ads-into-ai-chats-its-4th-ad-platform/",
+      "source": "PPC Land",
+      "published": "2026-12-17",
+      "topic": "mcp",
+      "companies": [
+        "AdLoop",
+        "LinkedIn",
+        "Google Ads",
+        "Microsoft Advertising",
+        "Reddit"
+      ],
+      "summary": "AdLoop, a free open-source MCP server that lets AI assistants such as Claude and ChatGPT work inside ad accounts, added read-only LinkedIn Ads support alongside Google, Microsoft and Reddit Ads. Version 0.58.1 (Dec 16) lists about 208 tools, and changes need human approval and run as dry runs by default.",
+      "why_it_matters": "Third-party MCP servers are growing faster than the platforms' own (Google's Ads MCP server has nine tools), so who controls agent access to ad accounts is still unsettled.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon gives AI coding tools a map from its old ad APIs to v1",
+      "url": "https://ppc.land/amazon-gives-ai-coding-tools-a-map-from-its-old-ad-apis-to-v1/",
+      "source": "PPC Land",
+      "published": "2026-12-17",
+      "topic": "mcp",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Amazon delivers AI migration skills through its Amazon Ads MCP Server. The first, ads-api-migration, maps Sponsored Products v3, Sponsored Brands and Amazon DSP code to Amazon Ads API v1 and runs inside tools like Claude Code and Kiro, producing suggestions developers must review. The feature shipped on Nov 2; this coverage is new.",
+      "why_it_matters": "Ad platforms are using MCP tooling to push developers through API migrations, not only to buy media.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "SmartyAds Extends Pixalate Partnership to Fight Ad Fraud Across CTV, Mobile App & Web Traffic",
+      "url": "https://www.exchangewire.com/blog/2026/12/17/smartyads-extends-pixalate-partnership-to-fight-ad-fraud-across-ctv-mobile-app-web-traffic/",
+      "source": "ExchangeWire (PressBox)",
+      "published": "2026-12-17",
+      "topic": "partnerships",
+      "companies": [
+        "SmartyAds",
+        "Pixalate"
+      ],
+      "summary": "SmartyAds, which runs both a DSP and an SSP, renewed its partnership with Pixalate for invalid-traffic monitoring across in-app, web and CTV. The release cites Pixalate's Q3 2026 IVT rates of about 38.9% for mobile app, 27.8% for CTV (up from about 19.3% a year earlier) and 21.4% for web.",
+      "why_it_matters": "CTV invalid traffic is rising fastest, so independent supply-quality verification is becoming a basic requirement for mid-tier exchanges competing for CTV budgets.",
+      "confidence": "high"
+    },
+    {
+      "headline": "C Squared Social Unveils SWIPE, the AI Performance Engine That Builds the Ads, the Videos, and the Landing Pages",
+      "url": "https://finance.yahoo.com/media-advertising/articles/c-squared-social-unveils-swipe-131600030.html",
+      "source": "PR Newswire via Yahoo Finance",
+      "published": "2026-12-17",
+      "topic": "product",
+      "companies": [
+        "C Squared Social"
+      ],
+      "summary": "C Squared Social launched SWIPE, an AI platform that produces static ads, video ads and persona-specific landing pages, with human designers reviewing every asset. It claims costs up to 80% below traditional creative retainers, a figure from a paid release that hasn't been independently verified.",
+      "why_it_matters": "AI-generated creative with human review is driving down the cost of creative volume for performance advertisers, which puts pressure on agency retainer pricing.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Ad Manager's Audience menu returns to Inventory after a 60-day overlap",
+      "url": "https://ppc.land/google-ad-managers-audience-menu-returns-to-inventory-after-a-60-day-overlap/",
+      "source": "PPC Land",
+      "published": "2026-12-18",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google's Ad Manager release notes say the Audience section will move from the Signals tab back to Inventory and appear under both for 60 days. Google says it's a navigation-only change and existing audience segments aren't affected.",
+      "why_it_matters": "It's a minor UI change with no effect on targeting, but publisher ops teams managing audience segments in Ad Manager 360 should know about it.",
+      "confidence": "low"
+    }
+  ]
+}
