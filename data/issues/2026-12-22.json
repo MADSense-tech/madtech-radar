@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-22",
+  "window_start": "2026-12-18",
+  "stories": [
+    {
+      "headline": "OpenAI launches ChatGPT for Marketing",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "source": "OpenAI",
+      "published": "2026-12-18",
+      "topic": "product",
+      "companies": [
+        "OpenAI",
+        "Adobe",
+        "Salesforce",
+        "HubSpot",
+        "Canva",
+        "Figma",
+        "Shopify",
+        "Mailchimp",
+        "Hightouch",
+        "Semrush",
+        "Supermetrics"
+      ],
+      "summary": "OpenAI launched a Marketing plugin that connects ChatGPT to a team's brand guidelines, past campaigns and dozens of third-party tools, including Adobe, Salesforce Marketing Cloud, HubSpot and Hightouch, to plan, create and measure campaigns. Adweek reports nearly 50 integrations and a rollout to Plus, Pro, Business, Enterprise and Edu users.",
+      "why_it_matters": "It positions ChatGPT as a front end to the martech stack, so vendors must decide how much of their workflow and customer interface to expose through it.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Perion's only rival bidder exits, leaving Affle's $11.70 offer alone",
+      "url": "https://ppc.land/perions-only-rival-bidder-exits-leaving-affles-11-70-offer-alone/",
+      "source": "PPC Land",
+      "published": "2026-12-21",
+      "topic": "mna",
+      "companies": [
+        "Perion Network",
+        "Affle"
+      ],
+      "summary": "Perion said on December 20 that the only competing bidder from its go-shop period has withdrawn, leaving Affle's agreed $11.70-per-share cash offer (about $420 million) in force. The board still recommends the deal ahead of a December 31 shareholder vote, and closing is possible from about January 30, 2027 if shareholders approve.",
+      "why_it_matters": "With no rival bidder left, Perion's CTV, retail media and DOOH assets look likely to pass to Affle, removing another independent public ad tech company, though approvals are still needed.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Meta's Muse will share your interests with Facebook and Instagram for ads",
+      "url": "https://thenextweb.com/news/meta-muse-interests-facebook-instagram-ads",
+      "source": "The Next Web",
+      "published": "2026-12-20",
+      "topic": "audience_data",
+      "companies": [
+        "Meta"
+      ],
+      "summary": "Meta's new Interests feature will pass a summary of users' tastes and shopping preferences, built from Muse AI assistant chats, to Facebook and Instagram, with ad personalization starting no earlier than March 31, 2027. It is on by default for new Muse users with other Meta profiles and opt-in for existing users; Meta says sensitive topics are excluded.",
+      "why_it_matters": "Conversational AI data becomes a first-party targeting signal inside Meta's walled garden, and the default-on setting for new users is a likely point of regulatory scrutiny.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Opening a website is not consent to cookies, Germany's top court holds",
+      "url": "https://ppc.land/opening-a-website-is-not-consent-to-cookies-germanys-top-court-holds/",
+      "source": "PPC Land",
+      "published": "2026-12-22",
+      "topic": "audience_data",
+      "companies": [],
+      "summary": "Full written reasons published December 22 in Federal Court of Justice case I ZR 5/26 (judgment pronounced December 17) say that visiting a site is not cookie consent and that legitimate interest cannot replace it. The court confirmed third-party cookie providers can be bound by the consent rule, but set aside the ruling against the unnamed analytics vendor and sent the case back to Frankfurt.",
+      "why_it_matters": "Ad tech and analytics vendors, not just publishers, face potential German liability for missing consent, raising the value of provable consent signals.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+      "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/",
+      "source": "Digiday",
+      "published": "2026-12-22",
+      "topic": "mna",
+      "companies": [
+        "AppLovin",
+        "Criteo",
+        "IPONWEB",
+        "BidSwitch",
+        "FreeWheel",
+        "Comcast"
+      ],
+      "summary": "Digiday examines whether AppLovin might sell Criteo's IPONWEB assets, notably BidSwitch, if its $27.50-per-share cash offer (about $1.5 billion in equity value), announced December 16, succeeds. Criteo has not formally accepted the offer, closing is expected in mid-2027 subject to approvals, and no divestiture plan is confirmed.",
+      "why_it_matters": "BidSwitch is shared programmatic infrastructure, so a change of owner would matter to the DSPs and SSPs that connect through it.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
+      "url": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/",
+      "source": "Digiday",
+      "published": "2026-12-22",
+      "topic": "audience_data",
+      "companies": [
+        "Apple",
+        "Google",
+        "Microsoft"
+      ],
+      "summary": "This explainer covers Safari 27.3's Global Privacy Control toggle, which is off by default and tells sites not to sell or share a user's data. It arrives as California's AB 566, which requires browsers to offer an opt-out signal, takes effect January 1; the toggle first appeared in a November 3 developer beta.",
+      "why_it_matters": "Wider browser support for opt-out signals could shrink addressable US audiences and makes honoring GPC an immediate compliance task.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Supermetrics brings campaign analysis and execution into ChatGPT for Marketing",
+      "url": "https://supermetrics.com/blog/supermetrics-chatgpt-for-marketing",
+      "source": "Supermetrics",
+      "published": "2026-12-18",
+      "topic": "mcp",
+      "companies": [
+        "Supermetrics",
+        "OpenAI"
+      ],
+      "summary": "The Supermetrics Marketing Agent plugin lets users analyze performance, create ads, change budgets and pause campaigns from ChatGPT across platforms including Google Ads, Meta, LinkedIn and TikTok; its ChatGPT directory listing shows it runs on a Supermetrics MCP server. New campaigns start paused, admins can require human approval, and changes are logged.",
+      "why_it_matters": "A marketing data vendor is moving from reporting into cross-platform execution inside a third-party assistant, making approval controls and audit logs a buying criterion.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Iterable launches MCP Server on Snowflake Marketplace",
+      "url": "https://finance.yahoo.com/technology/ai/articles/iterable-helps-marketers-turn-snowflake-160000512.html",
+      "source": "Business Wire via Yahoo Finance",
+      "published": "2026-12-21",
+      "topic": "mcp",
+      "companies": [
+        "Iterable",
+        "Snowflake"
+      ],
+      "summary": "Joint customers can give AI agents access to Iterable to design journeys, render templates, send proofs and analyze performance. Actions follow each user's existing Iterable permissions, and Snowflake admins control tool access.",
+      "why_it_matters": "It shows MCP becoming a distribution route for martech, with campaign activation moving closer to the data warehouse.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon opens up to outside AI shopping agents \u2014 as long as they leave out rivals",
+      "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21",
+      "topic": "partnerships",
+      "companies": [
+        "Amazon",
+        "Instinct"
+      ],
+      "summary": "US users of AI assistant Instinct can now get recommendations from Amazon's Alexa for Shopping when they indicate they want to shop on Amazon, with checkout staying on Amazon. A correction says sponsored listings appear only after users click through to Amazon, not inside Instinct.",
+      "why_it_matters": "Amazon is opening discovery to a third-party agent while keeping checkout and sponsored placements on its own properties.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Stagwell establishes AI-agent advertising as a core media channel",
+      "url": "https://www.stocktitan.net/news/STGW/stagwell-establishes-ai-agent-advertising-as-a-core-media-channel-017zgfus1quh.html",
+      "source": "Stagwell press release via StockTitan",
+      "published": "2026-12-21",
+      "topic": "product",
+      "companies": [
+        "Stagwell",
+        "Mobian",
+        "Freestar"
+      ],
+      "summary": "Stagwell added Mobian's Agent Ads to The Media Machine, letting all its agencies and clients plan, buy and measure ads aimed at AI systems. The ads are labeled, source-cited brand facts on participating publisher pages, targetable by industry vertical through Freestar's network.",
+      "why_it_matters": "It is an early attempt to make AI agents a buyable audience, although The Next Web notes it is unknown whether AI systems treat these ads differently from editorial content.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Update to our Commerce Audiences policy (December 2026)",
+      "url": "https://support.google.com/adspolicy/answer/19048431?hl=en",
+      "source": "Google Advertising Policies Help",
+      "published": "2026-12-18",
+      "topic": "audience_data",
+      "companies": [
+        "Google"
+      ],
+      "summary": "From January 18, 2027, Commerce Audiences rules become a standalone policy for Google Ads and Display & Video 360, and ads using them on Google's owned and operated inventory must send users to that commerce partner's domains. Google says this formalizes existing requirements, and the product is unavailable in the EEA, Switzerland and the UK.",
+      "why_it_matters": "It confirms that retailer shopper data on Google inventory is tied to driving traffic back to that retailer, limiting its use for brand-site or multi-retailer campaigns.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon lets advertisers train their own AI on its ad data, 30 days at a time",
+      "url": "https://ppc.land/amazon-lets-advertisers-train-their-own-ai-on-its-ad-data-30-days-at-a-time/",
+      "source": "PPC Land",
+      "published": "2026-12-19",
+      "topic": "audience_data",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Amazon Marketing Cloud custom model tools are now in open beta in the Amazon Ads API v1, limited to North America according to the get-started guide. Trained models expire after 30 days; the release note is dated December 16 and entered Amazon's developer feed on December 18.",
+      "why_it_matters": "It makes bring-your-own-model audience building in Amazon's clean room more programmable, though the expiry forces regular retraining.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "CTV Platform Starling Collaborates with TransUnion to Pair Audience Data with What People Watch",
+      "url": "https://finance.yahoo.com/media-advertising/articles/ctv-platform-starling-collaborates-transunion-140000479.html",
+      "source": "GlobeNewswire via Yahoo Finance",
+      "published": "2026-12-22",
+      "topic": "partnerships",
+      "companies": [
+        "Starling",
+        "TransUnion"
+      ],
+      "summary": "Advertisers can combine CTV supply-side platform Starling's viewing-based segments with TransUnion's identity-based owned and third-party audiences. TransUnion's off-the-shelf audiences are also available across select premium inventory on Starling.",
+      "why_it_matters": "It moves identity and audience data further into the sell side, giving buyers a CTV targeting route that relies less on DSP-side data.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Sam's Club rolls out new ad options as e-commerce surges",
+      "url": "https://finance.yahoo.com/media-advertising/articles/sam-club-rolls-ad-options-194800372.html",
+      "source": "Marketing Dive via Yahoo Finance",
+      "published": "2026-12-21",
+      "topic": "partnerships",
+      "companies": [
+        "Sam's Club Connect",
+        "Walmart",
+        "Meta"
+      ],
+      "summary": "Sam's Club Connect introduced offsite retargeting through Meta, serving Facebook and Instagram ads to select members based on their activity on its e-commerce site. It also introduced new in-club display formats.",
+      "why_it_matters": "It extends a membership-based retail media network's first-party signals into social inventory, with attributed orders and return on ad spend reported back.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Consumable and Infillion Bring Purchase-Based Targeting and Closed-Loop Measurement to Audio Advertising",
+      "url": "https://finance.yahoo.com/media-advertising/articles/consumable-infillion-bring-purchase-based-140300162.html",
+      "source": "Business Wire via Yahoo Finance",
+      "published": "2026-12-18",
+      "topic": "partnerships",
+      "companies": [
+        "Consumable",
+        "Infillion",
+        "Catalina",
+        "Foursquare"
+      ],
+      "summary": "Advertisers on Consumable's addressable audio inventory can target audiences built on Infillion's Catalina purchase data, down to UPC level. They can measure sales lift through Catalina and store visits through Foursquare.",
+      "why_it_matters": "It brings retail-media-style purchase targeting and sales measurement to audio outside a retailer's own network.",
+      "confidence": "high"
+    },
+    {
+      "headline": "IAS expands viewability and invalid traffic measurement to Threads Feed",
+      "url": "https://integralads.com/insider/ias-expands-viewability-and-ivt-measurement-to-threads-feed/",
+      "source": "Integral Ad Science",
+      "published": "2026-12-18",
+      "topic": "product",
+      "companies": [
+        "Integral Ad Science",
+        "Meta"
+      ],
+      "summary": "IAS extended Total Media Quality for Meta to cover viewability and invalid traffic for Threads Feed ads, adding to its existing brand safety and suitability measurement. The metrics are reported together in the IAS Signal dashboard.",
+      "why_it_matters": "Third-party viewability and fraud measurement removes a common barrier to moving larger brand budgets into Threads.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Smartsheet Launches Plugins That Bring the Full Marketing Lifecycle and Approved Assets into ChatGPT for Marketing",
+      "url": "https://www.smartsheet.com/content-center/news/smartsheet-launches-plugins-bring-full-marketing-lifecycle-and-approved-assets",
+      "source": "Smartsheet (press release)",
+      "published": "2026-12-18",
+      "topic": "mcp",
+      "companies": [
+        "Smartsheet",
+        "Brandfolder",
+        "OpenAI"
+      ],
+      "summary": "Smartsheet released two plugins for ChatGPT for Marketing, one connecting to live marketing plans and one to approved Brandfolder brand assets. They run on the existing Smartsheet MCP Server and a new Brandfolder MCP Server.",
+      "why_it_matters": "It puts campaign planning and brand-asset governance behind MCP, so assistants can work from approved content instead of ungoverned files.",
+      "confidence": "high"
+    },
+    {
+      "headline": "FTC Warns Four Companies About Compliance with Children's Privacy Law",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+      "source": "Federal Trade Commission",
+      "published": "2026-12-22",
+      "topic": "audience_data",
+      "companies": [],
+      "summary": "The FTC sent letters to four unnamed operators of potentially child-directed apps and websites, warning that their persistent-identifier and data-retention practices may violate the COPPA Rule. Identifiers collected under the internal-operations exception cannot be used for targeted advertising or profiling.",
+      "why_it_matters": "It signals FTC attention to how device and cookie IDs are justified on child-directed inventory, a risk for publishers and their data partners.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Hochul blocks New York health privacy bill again after 155 groups backed it",
+      "url": "https://ppc.land/hochul-blocks-new-york-health-privacy-bill-again-after-155-groups-backed-it/",
+      "source": "PPC Land",
+      "published": "2026-12-20",
+      "topic": "audience_data",
+      "companies": [],
+      "summary": "Governor Kathy Hochul vetoed the New York Health Information Privacy Act (S9269) on December 19, calling its definitions and scope too broad. The bill would have banned sales of regulated health data and required written authorization for health-interest ad targeting; ad trade groups had urged a veto.",
+      "why_it_matters": "Health-related audience segments avoid a strict new New York regime for now, though a new bill could be introduced in 2027.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Analytics adds Google Trends search interest data to Ask Advisor",
+      "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+      "source": "Google",
+      "published": "2026-12-21",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Ask Advisor in Google Analytics can now compare a site's organic traffic with category-level Google Trends search interest, including year-over-year and rising 30-day trends. The feature is in beta for English-language properties.",
+      "why_it_matters": "It helps marketers separate site-specific performance problems from market-wide demand shifts inside their analytics tool.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon's ad API now reviews ads before they exist, then forgets in an hour",
+      "url": "https://ppc.land/amazons-ad-api-now-reviews-ads-before-they-exist-then-forgets-in-an-hour/",
+      "source": "PPC Land",
+      "published": "2026-12-19",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Amazon added two open beta operations to Moderation API v1 that let software submit ad components for policy review before an ad is created, then retrieve results for up to one hour. Coverage includes Sponsored Products, Sponsored Brands, Sponsored Display, Sponsored TV, Amazon DSP and brand stores.",
+      "why_it_matters": "Pre-creation review lets automated and AI-generated creative pipelines catch policy rejections before launch.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon's ad API now finds the products sellers haven't advertised yet",
+      "url": "https://ppc.land/amazons-ad-api-now-finds-the-products-sellers-havent-advertised-yet/",
+      "source": "PPC Land",
+      "published": "2026-12-19",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "A December 18 release note added two Recommendations API types: one lists products ready to advertise but not yet advertised, and the other flags products with shopper-behavior shifts such as rising demand or falling conversion. Product readiness covers Sponsored Products and Sponsored Display; product segments cover Sponsored Products only.",
+      "why_it_matters": "It gives retail media tools a native Amazon signal for automating which products to promote.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Ads adds \"New branded searches\" column for YouTube and Demand Gen",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-adds-new-branded-searches-column/",
+      "source": "PPC News Feed",
+      "published": "2026-12-21",
+      "topic": "product",
+      "companies": [
+        "Google",
+        "YouTube"
+      ],
+      "summary": "A new Google Ads column counts brand searches from users who had not searched for the business in the previous 53 days. Access is currently limited to allowlisted accounts.",
+      "why_it_matters": "It offers a way to show that upper-funnel video creates new brand demand rather than capturing existing interest.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Sellcord Partners With Vibe To Bring Connected TV Advertising To Walmart Brands Of All Sizes",
+      "url": "https://menafn.com/1112147187/Sellcord-Partners-With-Vibe-To-Bring-Connected-TV-Advertising-To-Walmart-Brands-Of-All-Sizes",
+      "source": "GlobeNewswire via MENAFN",
+      "published": "2026-12-21",
+      "topic": "partnerships",
+      "companies": [
+        "SellCord",
+        "Vibe.co",
+        "Walmart Connect"
+      ],
+      "summary": "Walmart-focused commerce agency SellCord will let clients plan, launch and manage Vibe.co CTV campaigns inside its Dashna platform, using Walmart Audiences. The companies say there is no minimum spend or long-term contract.",
+      "why_it_matters": "It extends Walmart shopper data and CTV buying to smaller marketplace brands through an agency's own software.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Valpak HomeScreen Launches, Powered by Viamedia.ai, to Capture Household Attention Through Combined Direct Mail, CTV and Digital Advertising",
+      "url": "https://finance.yahoo.com/media-advertising/articles/valpak-homescreen-launches-powered-viamedia-140000133.html",
+      "source": "GlobeNewswire via Yahoo Finance",
+      "published": "2026-12-21",
+      "topic": "partnerships",
+      "companies": [
+        "Valpak",
+        "Viamedia.ai"
+      ],
+      "summary": "Valpak HomeScreen runs household-targeted CTV ahead of a Valpak mail drop, then reinforces the offer with mobile and social ads, with Viamedia.ai powering the CTV, digital and social parts. Reporting covers household-level offer redemption and sales lift.",
+      "why_it_matters": "It uses the postal household as the link between offline and CTV exposure, an alternative to cookie- or device-based matching.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Brands can now run YouTube creator campaigns end to end on GRIN",
+      "url": "https://finance.yahoo.com/media-advertising/articles/brands-now-run-youtube-creator-140000647.html",
+      "source": "Business Wire via Yahoo Finance",
+      "published": "2026-12-21",
+      "topic": "product",
+      "companies": [
+        "GRIN",
+        "YouTube",
+        "Google"
+      ],
+      "summary": "GRIN now supports YouTube creator discovery, offers, payments and measurement in one platform, building on its YouTube Creator Partnerships API integration. Brands can also boost creator videos as ads from their own Google Ads account with the creator's permission.",
+      "why_it_matters": "It ties creator sourcing directly to paid amplification, bringing influencer spend closer to standard media buying.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Gracenote and Jascent Introduce AI-Powered Video Intelligence Platform, Naming LG Channels as First Partner",
+      "url": "https://www.prnewswire.com/news-releases/gracenote-and-jascent-introduce-ai-powered-video-intelligence-platform-naming-lg-channels-as-first-partner-302972873.html",
+      "source": "PR Newswire",
+      "published": "2026-12-21",
+      "topic": "partnerships",
+      "companies": [
+        "Gracenote",
+        "Jascent",
+        "Nielsen",
+        "LG Electronics"
+      ],
+      "summary": "Nielsen units Gracenote and Jascent launched a platform that uses multimodal AI to turn video into scene-level data. LG Channels, the first partner, plans a proof of concept focused on content discovery.",
+      "why_it_matters": "Scene-level metadata could eventually support contextual CTV targeting, though the release announces no advertising product.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "NCPCR draft would ban personalised ads for India's under-18s",
+      "url": "https://ppc.land/ncpcr-draft-would-ban-personalised-ads-for-indias-under-18s/",
+      "source": "PPC Land",
+      "published": "2026-12-20",
+      "topic": "audience_data",
+      "companies": [],
+      "summary": "India's child rights commission released draft guidelines on December 18 that would end personalised and behavioural ad targeting of under-18s, allowing only contextual ads with country- or state-level location. Accounts of unknown age would be treated as children's; comments close January 20, 2027, and the draft sets no penalties.",
+      "why_it_matters": "If finalized, platforms would need age assurance and contextual fallbacks for a large share of Indian inventory.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Wyden revives a ban on targeted ads with 17 days left in Congress",
+      "url": "https://ppc.land/wyden-revives-a-ban-on-targeted-ads-with-17-days-left-in-congress/",
+      "source": "PPC Land",
+      "published": "2026-12-21",
+      "topic": "audience_data",
+      "companies": [],
+      "summary": "Senator Ron Wyden introduced S. 6041 on December 17 to prohibit targeted advertising by advertisers and advertising facilitators, with Cory Booker added as cosponsor on December 18. The text was unpublished as of December 20, and the bill dies if not enacted before this Congress ends on January 3, 2027.",
+      "why_it_matters": "Passage is very unlikely, but it signals the restrictive end of the 2027 federal privacy debate.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
+      "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
+      "source": "AdExchanger",
+      "published": "2026-12-21",
+      "topic": "audience_data",
+      "companies": [
+        "The Irish Times",
+        "Permutive",
+        "Amplified"
+      ],
+      "summary": "The Irish Times uses Permutive's AI audience optimization across more than 700 first-party segments, cross-referenced with Amplified attention data. In A/B tests with local agencies, optimized segments averaged 38% higher click-through rates and 17% higher active attention rates.",
+      "why_it_matters": "It is a publisher case for first-party audiences competing with social platforms on performance, although the results are self-reported.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Digiday Programmatic Marketing Summit December 2026 recap: As AI reshapes programmatic, the buy side wants control",
+      "url": "https://digiday.com/media-buying/digiday-programmatic-marketing-summit-december-2026-recap-as-ai-reshapes-programmatic-the-buy-side-wants-control/",
+      "source": "Digiday",
+      "published": "2026-12-21",
+      "topic": "audience_data",
+      "companies": [
+        "Meta",
+        "Kelly Scott Madison",
+        "Tinuiti",
+        "InterMedia"
+      ],
+      "summary": "Kelly Scott Madison's Ashley Hutchings said two of the agency's clients are in a Meta beta matching their data against Meta's clean room, and described identity as still fragmented. A Tinuiti executive advised brands to build a single \"ID spine\" and work with fewer partners.",
+      "why_it_matters": "Buyers are leaning on first-party data and clean rooms rather than waiting for one identifier to win.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Ads adds bulk removal of AI-generated assets",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-adds-bulk-removal-of-ai-generated-assets/",
+      "source": "PPC News Feed",
+      "published": "2026-12-22",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Advertisers can remove AI-generated and dynamic assets in bulk across multiple Search and Performance Max campaigns from the Associations report. Google documents the process in a help page titled \"Remove Google AI-generated assets.\"",
+      "why_it_matters": "It gives brands a practical control over automated creative at account scale.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Social9 Launches MCP Server So Social Media Teams Can Plan, Publish and Reply to Customers From Claude and ChatGPT",
+      "url": "https://markets.financialcontent.com/stocks/article/accwirecq-2026-12-21-social9-launches-mcp-server-so-social-media-teams-can-plan-publish-and-reply-to-customers-from-claude-and-chatgpt",
+      "source": "ACCESS Newswire via FinancialContent (press release)",
+      "published": "2026-12-20",
+      "topic": "mcp",
+      "companies": [
+        "Social9"
+      ],
+      "summary": "Social9 launched an MCP server with 73 tools for planning, publishing, reporting and replying across 11 social networks from Claude, ChatGPT, Cursor and other MCP apps. New connections start in test mode, and posts still follow each brand's approval rules.",
+      "why_it_matters": "Write-capable MCP access on plans starting at $12 a month suggests it is becoming a baseline feature even for small martech vendors.",
+      "confidence": "high"
+    },
+    {
+      "headline": "ViceVox Launches AI Social Media Management Platform for Brand Engagement",
+      "url": "https://martechedge.com/news/vicevox-launches-ai-social-media-management-platform-for-brand-engagement",
+      "source": "MarTech Edge",
+      "published": "2026-12-18",
+      "topic": "mcp",
+      "companies": [
+        "ViceVox"
+      ],
+      "summary": "ViceVox launched a social media management platform whose MCP server and REST API let assistants such as Claude, ChatGPT and Gemini handle comments and direct messages from a brand's own accounts. It includes escalation rules and logged actions, with approval workflows on some plans.",
+      "why_it_matters": "It extends MCP from pulling reports to live customer engagement, where brand-safety controls matter more.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Oktopost launches AI agents that B2B marketing teams can put to work without building anything",
+      "url": "https://www.einpresswire.com/article/964082882/oktopost-launches-ai-agents-that-b2b-marketing-teams-can-put-to-work-without-building-anything",
+      "source": "EIN Presswire",
+      "published": "2026-12-22",
+      "topic": "product",
+      "companies": [
+        "Oktopost"
+      ],
+      "summary": "Oktopost released two pre-built agents that turn new blog articles into social posts and employee advocacy suggestions. Both are available to all customers, with human approval on by default.",
+      "why_it_matters": "It reflects martech vendors moving from build-your-own agent tools to ready-made agents with approval controls.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Merchant Center adds top tagged product categories report for YouTube affiliate",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-12/merchant-center-adds-top-tagged-product-categories-report-youtube-affiliate/",
+      "source": "PPC News Feed",
+      "published": "2026-12-22",
+      "topic": "product",
+      "companies": [
+        "Google",
+        "YouTube"
+      ],
+      "summary": "A new Merchant Center report shows YouTube affiliate performance by product category, including creators tagging products, sales, views, clicks and conversion rates.",
+      "why_it_matters": "Category-level data helps retailers spot creator gaps and over-reliance on a single creator in YouTube commerce.",
+      "confidence": "medium"
+    }
+  ]
+}
