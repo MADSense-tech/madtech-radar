@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-29",
+  "window_start": "2026-12-22",
+  "stories": [
+    {
+      "headline": "Criteo wins 96% vote to become American. AppLovin is waiting",
+      "url": "https://ppc.land/criteo-wins-96-vote-to-become-american-applovin-is-waiting/",
+      "source": "PPC Land",
+      "published": "2026-12-29",
+      "topic": "mna",
+      "companies": [
+        "Criteo",
+        "AppLovin"
+      ],
+      "summary": "Criteo shareholders approved its move from Luxembourg to the US with 96.0% of votes cast; completion is expected on January 1, 2027. The move is one of two conditions Criteo must meet before it can accept AppLovin's binding $27.50-per-share (about $1.5 billion) cash offer; the other is French works council consultation.",
+      "why_it_matters": "It removes a key procedural hurdle to AppLovin acquiring a major independent commerce media and retargeting platform, though Criteo has not yet accepted and a sale would need a further shareholder vote.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google to AI agents: hands off DV360, use the service entrance",
+      "url": "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/",
+      "source": "PPC Land",
+      "published": "2026-12-22",
+      "topic": "mcp",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google told customers it will update its Platforms program policies in January 2027 to bar AI agents, agentic browsers and similar tools from operating or collecting data from the web interfaces of DV360, Campaign Manager 360, Search Ads 360, Google Ad Manager, Ad Manager 360 and Authorized Buyers without its express permission. Automated workflows are directed to official APIs or other authorized integrations, and Google Ads is not on the list.",
+      "why_it_matters": "Agentic buying on Google's enterprise stack will have to run through sanctioned APIs rather than browser automation, so teams and vendors should audit UI-driven agents before January.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Vermont's data broker law reaches cookie IDs and ad segments on January 1",
+      "url": "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/",
+      "source": "PPC Land",
+      "published": "2026-12-23",
+      "topic": "audience_data",
+      "companies": [],
+      "summary": "Vermont Attorney General guidance that PPC Land dates to December 22 says the state's amended data broker law covers device identifiers such as cookie and mobile advertising IDs, and derived data such as audience segments, from January 1, 2027. The annual registration fee rises from $100 to $900, and brokers must post a $20,000 bond.",
+      "why_it_matters": "Identity and audience-segment vendors that did not see themselves as data brokers may need to reassess their registration duties in Vermont.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Criteo has 114 data partners. A Dutch foundation would leave it 18",
+      "url": "https://ppc.land/criteo-has-114-data-partners-a-dutch-foundation-would-leave-it-18/",
+      "source": "PPC Land",
+      "published": "2026-12-29",
+      "topic": "audience_data",
+      "companies": [
+        "Criteo",
+        "AppLovin"
+      ],
+      "summary": "A summons that PPC Land says was served on December 28 has Data Justice Europe asking an Amsterdam court to restrict Criteo's tracking, retention and partner data sharing for people in the Netherlands, and to bar transfers of their data to AppLovin. The 18-partner figure is PPC Land's own calculation; a hearing is set for January 15, 2027, and Criteo calls the claims unfounded.",
+      "why_it_matters": "The case targets the data flows between Criteo and its prospective buyer AppLovin, so it could affect how much of Criteo's European data is usable after a deal.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Acast completes the acquisition of podcast pioneer Libsyn",
+      "url": "https://www.inderes.fi/en/releases/acast-completes-the-acquisition-of-podcast-pioneer-libsyn",
+      "source": "Acast press release (via Inderes)",
+      "published": "2026-12-29",
+      "topic": "mna",
+      "companies": [
+        "Acast",
+        "Libsyn"
+      ],
+      "summary": "Acast closed its purchase of Libsyn, first announced on December 1, at an enterprise value of $103 million. It paid about $105 million in cash, subject to post-closing adjustments, and says it is now the largest pure-play podcasting company in the US.",
+      "why_it_matters": "The deal consolidates podcast ad supply in the largest podcast ad market, giving US audio buyers a larger single seller.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Elon Musk's way to advertise: tell an AI, skip the clicking",
+      "url": "https://ppc.land/elon-musks-way-to-advertise-tell-an-ai-skip-the-clicking/",
+      "source": "PPC Land",
+      "published": "2026-12-29",
+      "topic": "mcp",
+      "companies": [
+        "X"
+      ],
+      "summary": "X began promoting its X Ads MCP server on December 28, after X Ads listings appeared in the Claude and ChatGPT directories by December 23, according to PPC Land. The server itself launched on August 24, 2026 with 23 tools; X's setup guide now lists 101 and says new campaigns are created as drafts that do not spend until activated.",
+      "why_it_matters": "Listing in mainstream assistant directories, with no developer app needed, makes the AI assistant a practical campaign interface for ordinary X advertisers and raises the need for approval controls on live-account changes.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "What did the ads really cost? Amazon's answer takes about a month",
+      "url": "https://ppc.land/what-did-the-ads-really-cost-amazons-answer-takes-about-a-month/",
+      "source": "PPC Land",
+      "published": "2026-12-27",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "On December 24, Amazon Ads opened two beta Marketing Stream v2 datasets: one shows campaign cost after settlement with supply partners, the other shows daily performance by audience segment and whether the segment came from Amazon or a third party. Reconciled cost usually arrives about a month late, and Amazon advises against production use during the beta.",
+      "why_it_matters": "Settled cost and segment-level data could improve Amazon media reconciliation and comparison of Amazon and third-party audiences, but the lag and beta status rule out in-flight optimization on reconciled cost for now.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "2026 Was Ad Tech's 'Everything Must Go' Year For Deals",
+      "url": "https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/",
+      "source": "AdExchanger",
+      "published": "2026-12-29",
+      "topic": "mna",
+      "companies": [
+        "AppLovin",
+        "Criteo",
+        "Zeta Global",
+        "Tealium",
+        "Magnite",
+        "Yospace",
+        "Publicis",
+        "LiveRamp",
+        "DoubleVerify",
+        "Perion"
+      ],
+      "summary": "This year-end analysis (not a new deal) cites LUMA Partners' count of 264 ad tech and martech deals through early December, down 11% from 2025. LUMA estimates that DoubleVerify and Perion sold for 71% and 76% below their respective highs.",
+      "why_it_matters": "It gives strategists a benchmark for how far ad tech valuations have reset as they assess vendor stability and likely consolidation in 2027.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Google left a Search Console door open for AI. Mueller expects it to shut",
+      "url": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/",
+      "source": "PPC Land",
+      "published": "2026-12-24",
+      "topic": "mcp",
+      "companies": [
+        "Google"
+      ],
+      "summary": "An unannounced Google Search Console MCP server was found exposing read-only performance data, including AI Overviews and AI Mode data by day and page but not by query. Google's John Mueller said it is \"not an official MCP server yet\" and that he expected it to be taken down, advising use of the standard API for lasting integrations.",
+      "why_it_matters": "It hints that Google may be working on MCP access to organic and AI-search performance data, but nothing should be built on this endpoint.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon advertisers no longer have to hand ad software every account",
+      "url": "https://ppc.land/amazon-advertisers-no-longer-have-to-hand-ad-software-every-account/",
+      "source": "PPC Land",
+      "published": "2026-12-27",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Advertisers authorizing an app through Login with Amazon can now share up to 100 chosen accounts instead of all current and future ones. Amazon's release note is dated December 21 and reached its feed on December 23; Amazon Marketing Cloud is not covered by a selection.",
+      "why_it_matters": "Narrower permissions reduce the risk of connecting outside tools and AI agents to Amazon Ads, though vendors must handle partial account access and the Marketing Cloud gap.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Amazon's ad spreadsheets can now pick TV apps. A blank cell bans them",
+      "url": "https://ppc.land/amazons-ad-spreadsheets-can-now-pick-tv-apps-a-blank-cell-bans-them/",
+      "source": "PPC Land",
+      "published": "2026-12-27",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "A December 23 Amazon Ads release note lets Amazon DSP buyers include as well as exclude streaming TV apps on video line items through bulk spreadsheets. A blank direction cell defaults to exclude, and the older blocking-only columns are deprecated.",
+      "why_it_matters": "CTV teams can manage app allowlists at scale in Amazon DSP, but need upload checks because a blank cell turns an intended allowlist into a blocklist.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Ads Requires Purchase Events for Cart Abandonment Ads",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-requires-purchase-events-cart-abandonment/",
+      "source": "PPC News Feed",
+      "published": "2026-12-26",
+      "topic": "audience_data",
+      "companies": [
+        "Google"
+      ],
+      "summary": "PPC News Feed reports that Google Ads Help pages now set out purchase-event requirements for cart abandonment in dynamic remarketing. If no purchase events with product IDs are detected, Google reportedly treats all cart items as completed purchases.",
+      "why_it_matters": "Retailers whose purchase tags omit product IDs may be losing cart abandonment targeting without realizing it.",
+      "confidence": "low"
+    },
+    {
+      "headline": "Shopping Campaigns Now Support Campaign-Level Business Logos",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-12/shopping-campaigns-now-support-campaign-level-business-logos/",
+      "source": "PPC News Feed",
+      "published": "2026-12-28",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google Ads now lets advertisers set a logo for an individual Shopping campaign, where previously only account-level logos were supported. It also works in Search Ads 360, the Google Ads API and for CSS merchants; the exact rollout date is not stated.",
+      "why_it_matters": "Multi-brand retailers and agencies can match Shopping ad branding to each campaign without splitting accounts.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "transcosmos launches a suite of AI Operations applications that transform digital marketing",
+      "url": "https://www.prnewswire.com/news-releases/transcosmos-launches-a-suite-of-ai-operations-applications-that-transform-digital-marketing-302974088.html",
+      "source": "PR Newswire (transcosmos press release)",
+      "published": "2026-12-22",
+      "topic": "product",
+      "companies": [
+        "transcosmos"
+      ],
+      "summary": "The Tokyo-based outsourcing company launched AI Operations App, a set of process agents covering research, strategy, creative and content production, web development, operations and analytics, with human review of key decisions. It claims some tasks drop from weeks or months to hours or days.",
+      "why_it_matters": "It shows marketing outsourcers packaging their service know-how as agents, which may put pressure on labor-based pricing for agencies and operations providers.",
+      "confidence": "high"
+    },
+    {
+      "headline": "seoClarity Upgrades Content Fusion as AI Answers Reshape Buyer Research",
+      "url": "https://martechseries.com/content/seoclarity-upgrades-content-fusion-as-ai-answers-reshape-buyer-research/",
+      "source": "MarTech Series",
+      "published": "2026-12-29",
+      "topic": "mcp",
+      "companies": [
+        "seoClarity"
+      ],
+      "summary": "seoClarity upgraded its Content Fusion optimizer to combine page analysis, briefing and AI-agent drafting in one workflow. All functions except the agentic writer can be queried through MCP.",
+      "why_it_matters": "It is an example of a martech vendor including MCP access in a product update while keeping generative drafting inside its own interface.",
+      "confidence": "high"
+    },
+    {
+      "headline": "WondrBridge and Prophecy announce partnership to advance AI-powered data preparation for enterprises",
+      "url": "https://www.mediainfoline.com/alliances/wondrbridge-and-prophecy-announce-partnership-to-advance-ai-powered-data-preparation-for-enterprises",
+      "source": "MediaInfoline",
+      "published": "2026-12-22",
+      "topic": "partnerships",
+      "companies": [
+        "WondrBridge",
+        "Wondrlab Group",
+        "Prophecy"
+      ],
+      "summary": "WondrBridge, part of the Wondrlab Group, will resell, implement and run Prophecy's AI data preparation platform as a managed service in Australia, New Zealand and India. Wondrlab's data engineering firms Cymetrix and BigStep Technologies will support delivery.",
+      "why_it_matters": "It shows a marketing-services group moving into managed AI and data infrastructure, although the deal targets enterprise data teams rather than advertising use cases.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "The Platform Group acquires influencer platform",
+      "url": "https://corporate.the-platform-group.com/news/the-platform-group-acquires-influencer-platform/d3a0ea6a-48a2-4825-8913-e1b9933bd109?disposition=inline",
+      "source": "The Platform Group (press release)",
+      "published": "2026-12-23",
+      "topic": "mna",
+      "companies": [
+        "The Platform Group",
+        "Pro & Me"
+      ],
+      "summary": "The Platform Group signed a deal for a majority stake in Berlin-based Pro & Me, which runs TikTok, YouTube and Google channels for corporate clients. The price and exact stake were not disclosed, and closing was expected within days.",
+      "why_it_matters": "It is a small example of a commerce platform operator buying social and creator marketing capability rather than partnering for it.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Outdoor Ad Effectiveness Measured with AI... Draftype Raises 3 Billion Won in Funding",
+      "url": "https://view.asiae.co.kr/en/article/2026122909250382225",
+      "source": "The Asia Business Daily",
+      "published": "2026-12-29",
+      "topic": "mna",
+      "companies": [
+        "Draftype",
+        "Stonebridge Ventures"
+      ],
+      "summary": "Seoul-based Draftype raised about 3 billion won in a Series B from Stonebridge Ventures. The money will expand its spatial data infrastructure and its technology for predicting and measuring ad effectiveness.",
+      "why_it_matters": "The round is small, but it shows investor interest in AI-based measurement for out-of-home advertising.",
+      "confidence": "high"
+    }
+  ]
+}
