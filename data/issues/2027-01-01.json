@@ -1,0 +1,142 @@
+{
+  "date": "2027-01-01",
+  "window_start": "2026-12-29",
+  "stories": [
+    {
+      "headline": "Amazon won't count a display ad on its store until half is on screen",
+      "url": "https://ppc.land/amazon-wont-count-a-display-ad-on-its-store-until-half-is-on-screen/",
+      "source": "PPC Land",
+      "published": "2027-01-01",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "From January 1, 2027, Amazon counts a display impression on its own store only once at least 50% of the ad's pixels enter the shopper's viewport, or 30% for large desktop formats. Amazon's November notice estimated store display impressions would fall about 63% on average, though PPC Land says that estimate was not measured against the final rule. Display ads on IMDb, publisher sites and third-party exchanges keep the older begin-to-render method.",
+      "why_it_matters": "Reported CPMs and click rates on Amazon store display will rise even if shopper behavior is unchanged, so January figures cannot be compared directly with December's. Reset benchmarks before judging performance.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Perion shareholders approve merger with Affle",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001338940/000117891326005956/zk2636746.htm",
+      "source": "Perion Network Form 6-K (SEC)",
+      "published": "2026-12-31",
+      "topic": "mna",
+      "companies": [
+        "Perion Network",
+        "Affle 3i"
+      ],
+      "summary": "Perion shareholders approved the company's merger agreement with Affle, an all-cash deal announced on November 1, 2026 at $11.70 per share, or about $420 million in equity value. A rival non-binding proposal received during the go-shop period was withdrawn before the vote. The deal has not closed; completion is expected in early 2027, subject to remaining conditions including a 30-day Israeli statutory waiting period.",
+      "why_it_matters": "The vote clears a major hurdle to India-based Affle taking over a Nasdaq-listed ad tech company. Perion clients and partners should plan for an ownership change early in 2027.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Amazon drops 13 ad pacing metrics from its API, with no replacement",
+      "url": "https://ppc.land/amazon-drops-13-ad-pacing-metrics-from-its-api-with-no-replacement/",
+      "source": "PPC Land",
+      "published": "2026-12-31",
+      "topic": "product",
+      "companies": [
+        "Amazon Ads"
+      ],
+      "summary": "Amazon is removing 13 current-flight pacing metrics, including delivery rate, budget at risk and projected spend, from its Ads Reporting API v1. The fields return null through January 14, 2027, and requests that include them return errors from January 15. Amazon points users to a pacing card in campaign manager and its Ads Agent chat, while raw flight budget, dates and cost remain available through the API.",
+      "why_it_matters": "Agencies and software vendors that automate pacing need to remove these fields and rebuild the calculations before January 15, or their reports will fail.",
+      "confidence": "high"
+    },
+    {
+      "headline": "Outside California? Here's How to Get the Privacy Switch Chrome Won't Give You",
+      "url": "https://allaboutcookies.org/chrome-global-privacy-control-california-opt-out",
+      "source": "All About Cookies",
+      "published": "2026-12-30",
+      "topic": "audience_data",
+      "companies": [
+        "Google",
+        "Apple",
+        "Microsoft"
+      ],
+      "summary": "California's Opt Me Out Act requires browsers to offer built-in opt-out controls from January 1, 2027. Chrome has added a setting that asks sites not to sell or share a user's data, but only for profiles Google determines belong to California residents. Safari 27.3 (off by default) and Edge (US-wide) offer similar controls without the California-only limit.",
+      "why_it_matters": "Native opt-out signals in mainstream browsers could shrink the pool of users whose data can be sold or shared for targeting. Chrome's California-only gating should limit the near-term effect elsewhere.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google: Demand Gen keyword targeting no longer stops ads on Discover and Gmail",
+      "url": "https://ppctimes.com/news/google-ads-demand-gen-contextual-targeting-discover-gmail",
+      "source": "The PPC Times",
+      "published": "2026-12-30",
+      "topic": "product",
+      "companies": [
+        "Google Ads"
+      ],
+      "summary": "Google's help page now says Demand Gen ad groups with keyword or topic inclusions serve unrestricted on Discover and Gmail. Previously they did not serve there unless optimized targeting was on. The change was detected on December 30; Google has not given an effective date, and a table on the same page is inconsistent with the new text.",
+      "why_it_matters": "Contextually targeted Demand Gen budgets could reach Discover and Gmail inventory without contextual limits. Buyers should check channel settings and network-level spend.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Ads Gains Automated Bidding At Ad Group Level",
+      "url": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-12-30",
+      "topic": "product",
+      "companies": [
+        "Google Ads"
+      ],
+      "summary": "Google Ads is showing an 'Automated' bidding option at the ad group level, described in the interface as letting Google optimize bids based on real-time auction dynamics. A practitioner spotted it and says it is rolling out. Another report places it in the TrueView target CPV interface, so it may be limited to video campaigns.",
+      "why_it_matters": "It would let buyers mix Google-controlled and target-based bidding within one campaign. Confirm which campaign types have it before changing account structure.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Magnum-backed EXTE to acquire Argentina's Logan in international expansion",
+      "url": "https://www.webcapitalriesgo.com/exte-participada-por-magnum-capital-adquiere-la-argentina-logan-y-refuerza-su-expansion-internacional/",
+      "source": "Webcapitalriesgo",
+      "published": "2026-12-30",
+      "topic": "mna",
+      "companies": [
+        "EXTE",
+        "Logan",
+        "Magnum Industrial Partners"
+      ],
+      "summary": "Madrid-based ad tech company EXTE, 52% owned by Magnum, has agreed to acquire Logan, a Buenos Aires digital advertising and data company, for an undisclosed price. The source does not confirm that the deal has closed. EXTE expects combined revenue above EUR 180 million, up from EUR 160 million.",
+      "why_it_matters": "This is EXTE's fifth acquisition since Magnum invested in 2022, a sign that private equity roll-ups are still building regional ad tech scale. It adds data and programmatic capability in Latin America.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Google Ads AI-Qualified Call Leads In The Wild",
+      "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-12-30",
+      "topic": "product",
+      "companies": [
+        "Google Ads"
+      ],
+      "summary": "An 'AI-qualified call leads' conversion action has been seen in a live Google Ads account, which the publication says is its first sighting in the console. The feature uses AI to review call recordings for intent signals and requires call recording to be on. Google's help document on it was covered in April, and the sighting rests on one account's screenshot.",
+      "why_it_matters": "It moves call measurement from simple call counts toward AI-judged lead quality. Lead-gen advertisers would need to weigh call-recording consent and reliance on Google's scoring.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Merchant Center automatic shipping updates are now available in all countries",
+      "url": "https://ppctimes.com/news/merchant-center-automatic-shipping-updates-all-countries",
+      "source": "The PPC Times",
+      "published": "2026-12-30",
+      "topic": "product",
+      "companies": [
+        "Google"
+      ],
+      "summary": "Google's Merchant Center help page now lists automatic shipping updates as available in all countries, where it previously described a US feature with opt-in for others. The feature also now reads free-shipping thresholds and minimum order values from merchant sites. The change was detected on December 30; Google does not state when it took effect.",
+      "why_it_matters": "Google is taking over more of the product data behind shopping listings. Commerce teams outside the US should check whether automated values match their actual shipping terms.",
+      "confidence": "medium"
+    },
+    {
+      "headline": "Ecer.com Integrates AdsClaw with Google OCI to Optimize B2B Advertising Through Full-Funnel Lead Intelligence",
+      "url": "https://www.prnewswire.com/news-releases/ecercom-integrates-adsclaw-with-google-oci-to-optimize-b2b-advertising-through-full-funnel-lead-intelligence-302977232.html",
+      "source": "PR Newswire (Ecer Technology release)",
+      "published": "2027-01-01",
+      "topic": "partnerships",
+      "companies": [
+        "Ecer Technology",
+        "Google Ads"
+      ],
+      "summary": "Ecer Technology says it has connected its AdsClaw advertising system to Google's Offline Conversion Import, sending verified B2B lead signals back to Google's ad system. This is a vendor announcement with no Google statement and no quantified results.",
+      "why_it_matters": "It is a small example of vendors feeding qualified lead outcomes into platform bidding instead of optimizing to raw form fills. Strategic weight is limited because it builds on an existing Google Ads feature.",
+      "confidence": "low"
+    }
+  ]
+}
